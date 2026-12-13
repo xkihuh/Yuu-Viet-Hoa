@@ -1,29 +1,32 @@
-## Yuu Việt Hoá cho Android 8.0 trở lên · Bản thử nghiệm 1.1.3
+## Yuu Việt Hoá Android 1.1.4 · Bản thử nghiệm
 
-**[Tải APK Android 1.1.3](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/download/android-v1.1.3/Yuu-Viet-Hoa-Android-1.1.3.apk)** · [Mã SHA-256](https://github.com/xkihuh/Yuu-Viet-Hoa/blob/main/downloads/SHA256SUMS-Android-1.1.3.txt)
+**[Tải APK cập nhật](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/download/android-v1.1.4/Yuu-Viet-Hoa-Android-1.1.4.apk)** · [Mã SHA-256](https://github.com/xkihuh/Yuu-Viet-Hoa/blob/main/downloads/SHA256SUMS-Android-1.1.4.txt)
 
-Cài APK cập nhật lên bản 1.1.2. Không cần root hay ứng dụng phụ. Kiểm tra Silver Palace **1.0.1.1**, đặt ngôn ngữ chữ thành **English** rồi thoát hẳn game.
+Có thể cài cập nhật trực tiếp lên Yuu 1.1.3. Gói dịch giữ nguyên từ bản 1.1.3. Nếu Yuu đã cài và xác minh đúng gói này, bạn không cần gỡ để cập nhật ứng dụng.
 
-### Nếu chưa biết đường dẫn
+### Nếu Yuu 1.1.3 không thấy thư mục game
 
-1. Mở Yuu và bấm **Tự tìm game**. Đọc thông báo rồi chọn **Cấp quyền** nếu đồng ý. Trên Android 11 trở lên, bật **Quản lý tất cả tệp** cho Yuu trong Cài đặt rồi quay lại. Android 8–10 dùng quyền Bộ nhớ.
-2. Yuu tìm các thư mục game thường gặp trên bộ nhớ dùng chung và thẻ nhớ đang gắn, bao gồm các cấu trúc UnrealGame, UE4Game, Content và Saved. Nếu có nhiều thư mục Paks, hãy chọn đúng bản game đang dùng.
-3. Nếu muốn kiểm tra trước, bấm **Thử quyền ghi**. Yuu tạo một tệp tạm nhỏ, ghi, đọc lại và xoá. Nếu đã cài gói cũ, bấm **Gỡ Việt hoá** trước khi cập nhật.
-4. Bấm **Cài Việt hoá**, đọc cảnh báo và chọn **Cài thử**. Mở lại game để kiểm tra. Nếu có lỗi, đóng game và bấm **Gỡ Việt hoá**. Hãy gỡ gói trước khi cập nhật game hoặc xoá Yuu.
+1. Mở Silver Palace, kiểm tra game **1.0.1.1**, tải đủ tài nguyên, chọn **English** cho phần chữ rồi thoát hẳn.
+2. Cài [Shizuku từ nguồn chính thức](https://shizuku.rikka.app/download/), phiên bản 13 trở lên. Cách này cần ứng dụng Shizuku riêng. Yuu chỉ hỗ trợ chế độ ADB và không yêu cầu root.
+3. Trên Android 11 trở lên, kết nối Wi-Fi tin cậy. Mở **Tùy chọn nhà phát triển → Gỡ lỗi không dây** rồi làm theo hướng dẫn ghép đôi trong Shizuku. Bấm **Khởi động** và đợi Shizuku báo đang chạy. Android 8–10 cần máy tính để khởi động qua ADB. [Xem hướng dẫn chính thức](https://shizuku.rikka.app/guide/setup/).
+4. Mở Yuu, bấm **Tìm bằng Shizuku → Tiếp tục**. Nếu đồng ý, cấp quyền cho Yuu trong hộp thoại Shizuku. Cách này không cần bật Quản lý tất cả tệp. Nếu đã từ chối, có thể mở mục **Ứng dụng được ủy quyền** trong Shizuku để quản lý quyền.
+5. Nếu có nhiều thư mục, chọn đúng Paks của game đang chơi. Bấm **Thử quyền ghi** để tạo, đọc lại và xoá một tệp tạm. Bước này chưa cài bản dịch.
+6. Khi đã kiểm tra đúng thư mục và phiên bản game, bấm **Cài Việt hoá → Cài thử**. Mở lại game để kiểm tra. Khi cần gỡ, thoát game, kết nối lại qua Shizuku và bấm **Gỡ Việt hoá**. Gỡ gói trước khi cập nhật game hoặc xoá Yuu.
 
-### Khi ứng dụng Tệp thấy game nhưng Yuu không thấy
+Shizuku chạy bằng ADB có quyền cao hơn ứng dụng thông thường. Chỉ cấp quyền cho ứng dụng bạn tin tưởng. Không gửi mã ghép đôi cho người khác. Bạn có thể thu hồi quyền của Yuu trong Shizuku và tắt gỡ lỗi sau khi dùng xong. Nếu thiết bị khởi động lại, bạn có thể phải khởi động lại Shizuku.
 
-- **Chọn thư mục game** dùng trình chọn của hệ thống, không yêu cầu quyền toàn bộ tệp. Chọn Paks hoặc thư mục game chứa Paks. Có thể chọn thư mục cha nếu cấu trúc được hỗ trợ.
-- **Dán đường dẫn** dùng đường dẫn sao chép từ mục Chi tiết hoặc Thông tin trong trình quản lý tệp, chẳng hạn đường dẫn bắt đầu bằng `/storage/emulated/0/`. Cách này dùng cùng quyền với Tự tìm game.
-- Android 11 trở lên hạn chế quyền truy cập thư mục riêng của ứng dụng khác, đặc biệt `Android/data` và `Android/obb`. Trình quản lý tệp của nhà sản xuất có thể có quyền khác Yuu. Bật Quản lý tất cả tệp hoặc nhập đường dẫn không đảm bảo Yuu sẽ truy cập được. [Tài liệu Android](https://developer.android.com/training/data-storage/manage-all-files)
-- **Xuất PAK để chép thủ công** chỉ lưu gói ra thư mục bạn chọn. Dùng thư mục trống, giữ nguyên tên `pakchunk9999-YuuVietHoa-Android_99_P.pak`. Chỉ chép nếu trình quản lý tệp sẵn có cho phép ghi vào đúng Paks của Silver Palace Android. Không ghi đè tệp có sẵn. Chỉ xoá đúng tệp đã chép khi cần gỡ. Nếu cả hai ứng dụng đều bị chặn thì phương án này cũng không cài được.
-- Khi gặp lỗi, bấm **Sao chép báo cáo** trong Yuu. Báo cáo có phiên bản Android, trạng thái quyền và kết quả kiểm tra, không kèm đường dẫn. Yuu không tự gửi báo cáo.
+### Nếu chưa tìm thấy Paks
 
-### Dữ liệu và giới hạn
+- Yuu dò thư mục game trong vùng lưu trữ dùng chung của hồ sơ Android hiện tại, gồm các vị trí phổ biến bên dưới `Android/data`, `Android/media` và `Android/obb`. Không cần tự nhập đường dẫn khi dùng Shizuku.
+- Android hoặc nhà sản xuất vẫn có thể chặn quyền đọc hoặc ghi. Chỉ thấy OBB, UTOC hay UCAS cũng chưa đủ để cài. Yuu cần nhận diện thư mục Paks phù hợp và một gói Unreal PAK Android v11. Không hỗ trợ bộ nhớ riêng nội bộ của ứng dụng game.
+- Bấm **Sao chép báo cáo** sau khi dò hoặc kiểm tra. Báo cáo ghi trạng thái kết nối, quyền và kết quả xử lý, không kèm tên thư mục, đường dẫn hay mã ghép đôi. Yuu không tự gửi báo cáo.
+- Nếu không dùng Shizuku, các cách **Tự tìm game**, **Chọn thư mục game** và **Dán đường dẫn** vẫn khả dụng. **Xuất PAK** chỉ tạo tệp để chép thủ công khi trình quản lý tệp sẵn có cho phép. Không ghi đè tệp game.
 
-- Quản lý tất cả tệp là quyền rộng đối với bộ nhớ dùng chung. Yuu dùng quyền này để tìm thư mục game, kiểm tra và quản lý gói Yuu. Có thể thu hồi trong Cài đặt sau khi sử dụng. Khi gỡ gói có thể cần cấp lại. APK hoạt động ngoại tuyến, không yêu cầu quyền Internet.
-- Yuu nhận diện PAK Android Unreal v11 và thêm một tệp riêng. Yuu kiểm tra SHA-256 khi cài và gỡ, không ghi đè PAK gốc. Ứng dụng nhận diện cả gói đi kèm bản 1.1.2.
-- Gói tham chiếu dùng ba bảng từ bản PC 1.0.0.17, đã đồng bộ 349 mục hiệu đính của Yuu PC 1.1.3. Có 28.342 mục khác tiếng Anh trong 29.408 mục. Giữ nguyên tên nhân vật đã nhận diện. Chưa dịch toàn bộ cốt truyện.
-- Đã kiểm thử với thư mục mô phỏng. Chưa xác nhận Silver Palace Android thật nạp được gói. Game có thể thiếu chữ hoặc không khởi động được. Mod không chính thức có thể vi phạm điều khoản và khiến tài khoản bị khoá. Chỉ sử dụng khi được phép.
-- Dữ liệu tham chiếu từ SilverPalaceTools Việt hóa 0.2.1 và hình vẽ lại theo ảnh tham khảo. Yuu là ứng dụng độc lập.
+### Phạm vi và kiểm thử
+
+Yuu thêm tệp `pakchunk9999-YuuVietHoa-Android_99_P.pak` riêng và kiểm tra SHA-256 khi cài hoặc gỡ. Ứng dụng hoạt động ngoại tuyến. Cách dò thông thường hoặc dán đường dẫn có thể xin quyền quản lý tệp dùng chung. Quyền này độc lập với quyền Shizuku.
+
+Gói tham chiếu dùng ba bảng từ PC 1.0.0.17 đã hiệu đính, giữ nguyên tên nhân vật đã nhận diện. Chưa dịch toàn bộ cốt truyện. Đã thử trên dữ liệu và Android mô phỏng. Chưa kiểm chứng kết nối với Shizuku trên điện thoại thật hoặc việc game nạp gói. Game có thể không hiện tiếng Việt hoặc gặp lỗi khi khởi động. Mod không chính thức có thể vi phạm điều khoản và khiến tài khoản bị khoá. Chỉ dùng khi được phép.
+
+Dữ liệu tham chiếu từ SilverPalaceTools Việt hóa 0.2.1. [Shizuku API](https://github.com/RikkaApps/Shizuku-API) 13.1.5 của RikkaW được sử dụng theo giấy phép MIT, kèm trong APK. Yuu là ứng dụng độc lập.
 
