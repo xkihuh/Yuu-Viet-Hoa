@@ -1,6 +1,16 @@
 # Yuu Việt Hoá
 
-Ứng dụng Windows x64 cài và gỡ bản Việt hoá giao diện Silver Palace. Yuu hoạt động ngoại tuyến và thêm một tệp PAK riêng vào thư mục game.
+Ứng dụng cài và gỡ bản Việt hoá giao diện Silver Palace cho Android và Windows x64. Yuu hoạt động ngoại tuyến và thêm một tệp PAK riêng vào thư mục game.
+
+## Android 8.0 trở lên
+
+**[Tải APK Android 1.1.2](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/download/android-v1.1.2/Yuu-Viet-Hoa-Android-1.1.2.apk)** · [Hướng dẫn](ANDROID.md) · [Bản phát hành Android](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/tag/android-v1.1.2)
+
+Chỉ cài được nếu Android cho chọn và ghi vào thư mục Paks của Silver Palace. Android 11 trở lên thường chặn `Android/data` và `Android/obb`. Chưa xác nhận game Android thực tế nạp được gói giao diện tham chiếu từ bản PC 1.0.0.17.
+
+<img src="giao-dien-android.png" alt="Màn hình chọn thư mục trên Android 15 mô phỏng" width="310">
+
+## Windows 10/11 x64
 
 **[Tải Yuu 1.1.2 để chạy ngay (.exe)](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/download/v1.1.2/Yuu-Viet-Hoa-1.1.2.exe)** · [Tải bộ cài (.exe)](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/download/v1.1.2/Yuu-Viet-Hoa-Setup-1.1.2.exe) · [Bản phát hành](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/tag/v1.1.2)
 
