@@ -4,11 +4,11 @@
 
 ## Android 8.0 trở lên
 
-**[Tải APK Android 1.1.3](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/download/android-v1.1.3/Yuu-Viet-Hoa-Android-1.1.3.apk)** · [Hướng dẫn](ANDROID.md) · [Bản phát hành Android](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/tag/android-v1.1.3)
+**[Tải APK Android 1.1.4](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/download/android-v1.1.4/Yuu-Viet-Hoa-Android-1.1.4.apk)** · [Hướng dẫn](ANDROID.md) · [Bản phát hành Android](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/tag/android-v1.1.4)
 
-**Chưa biết đường dẫn?** Mở Yuu, bấm **Tự tìm game**, cấp quyền bộ nhớ nếu đồng ý rồi quay lại. Bạn cũng có thể chọn riêng thư mục qua trình chọn Android. Khi tìm thấy Paks, bấm **Thử quyền ghi** để kiểm tra trước khi cài. Nếu đã cài gói 1.1.2, gỡ gói cũ trong Yuu rồi cài lại.
+**Nếu không mở được thư mục game**, bạn có thể dùng **Tìm bằng Shizuku**. Cài [Shizuku bản 13 trở lên](https://shizuku.rikka.app/download/), khởi động bằng gỡ lỗi không dây trên Android 11 trở lên hoặc ADB trên máy tính, rồi cấp quyền cho Yuu khi được hỏi. Không yêu cầu root. Hãy đọc [hướng dẫn và giới hạn](ANDROID.md) trước khi cấp quyền.
 
-Android 11 trở lên có thể chặn `Android/data` và `Android/obb` ngay cả khi bật Quản lý tất cả tệp. Nút **Xuất PAK** chỉ lưu tệp để chép thủ công nếu trình quản lý tệp sẵn có cho phép ghi vào đúng thư mục game. Chưa xác nhận game Android thực tế nạp được gói giao diện tham chiếu từ bản PC 1.0.0.17.
+Khi tìm thấy Paks, bấm **Thử quyền ghi** rồi **Cài Việt hoá**. Các cách tìm game thông thường vẫn hoạt động khi không cài Shizuku. Android vẫn có thể chặn dữ liệu game. Chưa xác nhận trên điện thoại chạy Silver Palace thật. Bản này dùng cùng gói dịch với Yuu Android 1.1.3.
 
 <img src="giao-dien-android.png" alt="Màn hình chọn thư mục trên Android 15 mô phỏng" width="310">
 
