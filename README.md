@@ -1,6 +1,6 @@
 # Yuu Việt Hoá
 
-Ứng dụng cài và gỡ bản Việt hoá giao diện Silver Palace cho Android và Windows x64. Yuu hoạt động ngoại tuyến và thêm một tệp PAK riêng vào thư mục game.
+Ứng dụng cài và gỡ bản Việt hoá giao diện Silver Palace cho Android và Windows x64. Bạn có thể cài và gỡ gói ngoại tuyến. Bản Windows kiểm tra cập nhật qua GitHub khi mở.
 
 ## Android 8.0 trở lên
 
@@ -12,46 +12,39 @@ Khi tìm thấy Paks, bấm **Thử quyền ghi** rồi **Cài Việt hoá**. C�
 
 <img src="giao-dien-android.png" alt="Màn hình chọn thư mục trên Android 15 mô phỏng" width="310">
 
-## Windows 10/11 x64
+## Windows 10/11 x64 · Silver Palace 1.0.1.1
 
-**[Tải Yuu 1.1.3 để chạy ngay (.exe)](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/download/v1.1.3/Yuu-Viet-Hoa-1.1.3.exe)** · [Tải bộ cài (.exe)](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/download/v1.1.3/Yuu-Viet-Hoa-Setup-1.1.3.exe) · [Bản phát hành](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/tag/v1.1.3)
+Chọn một trong hai tệp EXE.
 
-> **Bản thử nghiệm cho game 1.0.1.1.** Khi mọi chỉ mục PAK đều mã hoá, Yuu sẽ hỏi trước khi cài thử gói 1.0.0.17. Chưa xác nhận game 1.0.1.1 nạp được gói này. Các mục mới hoặc đã thay đổi có thể bị thiếu hoặc hiển thị sai.
+- [Chạy trực tiếp](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/download/v1.2.0/Yuu-Viet-Hoa-1.2.0.exe)
+- [Bộ cài có lối tắt](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/download/v1.2.0/Yuu-Viet-Hoa-Setup-1.2.0.exe)
 
-![Giao diện của Yuu Việt Hoá 1.1.3 trên thư mục game mô phỏng](giao-dien.png)
+![Giao diện Yuu Việt Hoá 1.2.0 với thư mục game mô phỏng](giao-dien.png)
 
-## Thay đổi trong bản PC 1.1.3
+### Cách dùng
 
-Đã hiệu đính 349 mục so với 1.1.2, gồm 105 mô tả kỹ năng của 21 nhân vật. Trong **Cách điều khiển**, hai mục **Chạy nhanh (nhân vật)** và **Tăng tốc (thú cưỡi)** cho phép chọn cách dùng nút.
+Chọn **English** cho phần chữ rồi thoát game. Mở Yuu để tự tìm thư mục. Nếu chưa tìm thấy, kéo thư mục game vào cửa sổ hoặc bấm **Chọn Thư Mục**. Bấm **Kiểm Tra** để xem kết quả ngay trên giao diện. Chỉ khi bấm **In Log Lỗi**, Yuu mới lưu báo cáo JSON.
 
-| Tùy chọn | Cách dùng |
-| --- | --- |
-| Nhấn giữ | Thả nút để ngừng chạy nhanh hoặc tăng tốc. |
-| Giữ rồi thả | Giữ nút đủ lâu rồi thả ra để tiếp tục chạy nhanh hoặc tăng tốc. |
-| Nhấn để bật/tắt | Nhấn một lần để bật, nhấn lần nữa để tắt. |
+**Ẩn UID** thay trực tiếp hai mẫu chứa số và hai nhãn UID trong gói chữ. Bật trước khi bấm **Cài Việt hoá** hoặc đổi công tắc khi đã cài gói tương thích. Đóng game trước khi đổi. Tắt để khôi phục. Nếu Yuu báo gói cũ, gỡ gói bằng Yuu rồi cài lại.
 
-## Cài và gỡ
+**Cập nhật** nằm trên thanh trên cùng. Yuu kiểm tra GitHub mỗi lần mở, chỉ tự cài khi bạn bật tuỳ chọn này. Trước khi chạy bản mới, Yuu đối chiếu dung lượng và SHA-256 với GitHub.
 
-1. Tắt Yuu cũ. Trong game, đặt ngôn ngữ chữ thành **English** rồi thoát hẳn.
-2. Mở **Yuu-Viet-Hoa-1.1.3.exe**. Nếu thấy **Gỡ Việt hoá**, bấm để gỡ gói cũ trước. Chỉ tải EXE mới sẽ chưa đổi chữ trong game. Bấm **Cài Việt hoá** để cài. Có thể chọn **Không** khi Yuu hỏi dùng gói cũ.
-3. Nếu Windows yêu cầu quyền quản trị, hãy kiểm tra đúng EXE vừa tải và chỉ chọn **Có** nếu bạn tin cậy tệp.
-4. Mở game từ trình khởi chạy và kiểm tra chữ. Nếu game không vào được hoặc chữ hiển thị sai, đóng game rồi bấm **Gỡ Việt hoá** trong Yuu.
+### Giới hạn
 
-Chỉ tải một EXE. Bộ cài tuỳ chọn tạo lối tắt và mặc định đặt ứng dụng ở `D:\Sliver VietHoa`. Nhấn **F1** để mở hướng dẫn ngay trong Yuu.
+- Đã kiểm tra bộ cài và khởi động ứng dụng trên Windows qua GitHub Actions. Đã kiểm tra thao tác với PAK mô phỏng trong Wine. Chưa xác minh HUD trong game thật. UID được game vẽ riêng vẫn có thể hiện. Kiểm tra màn hình và ảnh chụp trước khi chia sẻ.
+- Khi không đọc được các chỉ mục PAK do mã hoá, Yuu hỏi trước khi dùng gói 1.0.0.17. Gói có thể thiếu chữ, sai nội dung hoặc không được game nạp. Nếu gặp lỗi, đóng game và bấm **Gỡ Việt hoá**.
+- EXE chưa ký số. Yuu là ứng dụng cộng đồng. Dùng mod có thể khiến tài khoản bị khoá, kể cả khi đã ẩn UID.
 
-## Sửa lỗi Windows từ chối ghi tệp
+### Thư mục và quyền ghi
 
-Bản 1.1.3 chạy với quyền thông thường. Khi Windows chặn ghi hoặc gỡ gói đi kèm trong thư mục mặc định dưới `C:\Program Files\SilverPalaceLauncherGlobal`, Yuu xin quyền qua hộp thoại UAC cho riêng thao tác đó. Yuu không thay đổi quyền thư mục. Nếu không lưu được biên nhận, Yuu vẫn nhận diện gói đi kèm bằng tên và SHA-256.
+Bộ cài ưu tiên thư mục đã cài trước đó, sau đó là `D:\Sliver VietHoa` hoặc thư mục ứng dụng người dùng khi không có ổ D. Nếu Windows chặn thao tác với gói đi kèm trong thư mục mặc định dưới `C:\Program Files\SilverPalaceLauncherGlobal`, Yuu có thể hỏi quyền qua UAC. Chỉ cấp quyền khi bạn tin cậy EXE.
 
-Bấm **Xem báo cáo** sau khi cài. Với gói đi kèm, tệp `Yuu-1.1.3-install-Kiem-tra-*.json` ghi bước xử lý, mã lỗi hệ thống ban đầu và kết quả xin quyền. Bản thử nghiệm đã qua kiểm tra với lỗi quyền ghi mô phỏng trong Wine. Chưa kiểm chứng trên Windows thật.
+Bấm **In Log Lỗi** ngay sau thao tác cần hỗ trợ. Tệp JSON được lưu cạnh ứng dụng, nếu không ghi được sẽ thử Desktop rồi thư mục dữ liệu Yuu. Xem vị trí ở cuối cửa sổ.
 
-## Phạm vi bản dịch và kiểm thử
+### Bản dịch
 
-- Khi đọc được dữ liệu game, Yuu chỉ dịch các mục trùng mã và câu tiếng Anh. Những câu mới hoặc đã thay đổi vẫn là tiếng Anh.
-- Gói đi kèm dùng dữ liệu 1.0.0.17, gồm 29.408 mục, trong đó 28.342 mục đã đổi. Các tên nhân vật đã nhận diện giữ theo nguyên bản. Bản dịch chưa bao gồm toàn bộ cốt truyện.
-- Đã kiểm thử tệp EXE trong Wine với 3 PAK mô phỏng có cờ mã hoá chỉ mục. Đã thử gỡ gói 1.1.2 trước khi cài 1.1.3. Khi cài, công cụ đọc PAK độc lập trích xuất được đủ ba bảng ngôn ngữ. Sau khi gỡ, mã SHA-256 của các PAK gốc không đổi.
-- **Đã kiểm tra tệp** trong giao diện là kết quả kiểm tra tệp trên ổ đĩa. Yuu không theo dõi game để xác nhận hiển thị chữ.
+Yuu giữ các hiệu đính điều khiển, 105 mô tả kỹ năng và tên nhân vật đã nhận diện của bản PC 1.1.3. Với bảng đọc được, Yuu chỉ đổi các mục khớp cả mã và câu tiếng Anh. Gói 1.0.0.17 có 29.408 mục, trong đó 28.342 mục đã đổi. Bản dịch chưa bao gồm toàn bộ cốt truyện.
 
-Các EXE chưa ký số. Mod không chính thức có thể vi phạm điều khoản và khiến tài khoản bị khoá. Chỉ sử dụng khi được phép. Dữ liệu tham chiếu từ SilverPalaceTools Việt hóa 0.2.1. Yuu là ứng dụng độc lập.
+Dữ liệu tham chiếu từ SilverPalaceTools Việt hóa 0.2.1. Nhấn **F1** trong ứng dụng để xem hướng dẫn và giấy phép.
 
-[Mã SHA-256](downloads/SHA256SUMS-1.1.3.txt) · [Hướng dẫn đầy đủ](Yuu-Huong-Dan.txt) · [Nguồn và giấy phép](Yuu-Giay-Phep.txt)
+[Mã SHA-256](downloads/SHA256SUMS-1.2.0.txt) · [Hướng dẫn đầy đủ](Yuu-Huong-Dan.txt) · [Nguồn và giấy phép](Yuu-Giay-Phep.txt)
