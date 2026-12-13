@@ -2,7 +2,7 @@
 
 Ứng dụng Windows x64 cài và gỡ bản Việt hoá giao diện Silver Palace. Yuu hoạt động ngoại tuyến và thêm một tệp PAK riêng vào thư mục game.
 
-**[Tải Yuu 1.1.1 để chạy ngay (.exe)](https://raw.githubusercontent.com/xkihuh/Yuu-Viet-Hoa/main/downloads/Yuu-Viet-Hoa-1.1.1.exe)** · [Tải bộ cài (.exe)](https://raw.githubusercontent.com/xkihuh/Yuu-Viet-Hoa/main/downloads/Yuu-Viet-Hoa-Setup-1.1.1.exe) · [Bản phát hành](https://github.com/xkihuh/Yuu-Viet-Hoa/releases)
+**[Tải Yuu 1.1.1 để chạy ngay (.exe)](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/download/v1.1.1/Yuu-Viet-Hoa-1.1.1.exe)** · [Tải bộ cài (.exe)](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/download/v1.1.1/Yuu-Viet-Hoa-Setup-1.1.1.exe) · [Bản phát hành](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/tag/v1.1.1)
 
 > **Bản thử nghiệm cho game 1.0.1.1.** Khi mọi chỉ mục PAK đều mã hoá, Yuu sẽ hỏi trước khi cài thử gói 1.0.0.17. Chưa xác nhận game 1.0.1.1 nạp được gói này. Các mục mới hoặc đã thay đổi có thể bị thiếu hoặc hiển thị sai.
 
@@ -26,4 +26,3 @@ Chỉ tải một EXE. Bộ cài tuỳ chọn tạo lối tắt và mặc địn
 Các EXE chưa ký số. Mod không chính thức có thể vi phạm điều khoản và khiến tài khoản bị khoá. Chỉ sử dụng khi được phép. Dữ liệu tham chiếu từ SilverPalaceTools Việt hóa 0.2.1. Yuu là ứng dụng độc lập.
 
 [Mã SHA-256](downloads/SHA256SUMS-1.1.1.txt) · [Hướng dẫn đầy đủ](Yuu-Huong-Dan.txt) · [Nguồn và giấy phép](Yuu-Giay-Phep.txt)
-
