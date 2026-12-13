@@ -2,15 +2,16 @@
 
 Ứng dụng cài và gỡ bản Việt hoá giao diện Silver Palace cho Android và Windows x64. Bạn có thể cài và gỡ gói ngoại tuyến. Bản Windows kiểm tra cập nhật qua GitHub khi mở.
 
-## Android 8.0 trở lên
+## Android 8 trở lên · Silver Palace Global
 
-**[Tải APK Android 1.1.4](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/download/android-v1.1.4/Yuu-Viet-Hoa-Android-1.1.4.apk)** · [Hướng dẫn](ANDROID.md) · [Bản phát hành Android](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/tag/android-v1.1.4)
+**[Tải APK Android 1.2.1](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/download/android-v1.2.1/Yuu-Viet-Hoa-Android-1.2.1.apk)** · [Hướng dẫn](ANDROID.md) · [Bản phát hành Android](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/tag/android-v1.2.1)
 
-**Nếu không mở được thư mục game**, bạn có thể dùng **Tìm bằng Shizuku**. Cài [Shizuku bản 13 trở lên](https://shizuku.rikka.app/download/), khởi động bằng gỡ lỗi không dây trên Android 11 trở lên hoặc ADB trên máy tính, rồi cấp quyền cho Yuu khi được hỏi. Không yêu cầu root. Hãy đọc [hướng dẫn và giới hạn](ANDROID.md) trước khi cấp quyền.
+Chọn **English** trong game, tải đủ tài nguyên rồi thoát hẳn. Với bản Google Play, khởi động [Shizuku 13 trở lên](https://shizuku.rikka.app/download/) qua ADB. Trong Yuu, chọn **Tìm bằng Shizuku** rồi **Cài Việt hoá**. Yuu có thể chuẩn bị 10 tệp từ dữ liệu game trên máy khi chưa có thư mục Paks.
 
-Khi tìm thấy Paks, bấm **Thử quyền ghi** rồi **Cài Việt hoá**. Các cách tìm game thông thường vẫn hoạt động khi không cài Shizuku. Android vẫn có thể chặn dữ liệu game. Chưa xác nhận trên điện thoại chạy Silver Palace thật. Bản này dùng cùng gói dịch với Yuu Android 1.1.3.
+- **Cập nhật** tự kiểm tra GitHub khi mở. Bật **Tự tải bản cập nhật** nếu muốn. Android sẽ yêu cầu bạn xác nhận khi cài.
+- **Ẩn UID** dùng gói chữ thay thế. Nếu game không nhận, tắt lại để khôi phục gói thường. UID do game vẽ riêng vẫn có thể hiện. Chưa kiểm chứng trên điện thoại chạy game thật.
 
-<img src="giao-dien-android.png" alt="Màn hình chọn thư mục trên Android 15 mô phỏng" width="310">
+<img src="giao-dien-android.png" alt="Yuu Android 1.2.1 trên Android 15 mô phỏng" width="310">
 
 ## Windows 10/11 x64 · Silver Palace 1.0.1.1
 
