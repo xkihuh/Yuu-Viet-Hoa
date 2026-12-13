@@ -4,9 +4,11 @@
 
 ## Android 8.0 trở lên
 
-**[Tải APK Android 1.1.2](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/download/android-v1.1.2/Yuu-Viet-Hoa-Android-1.1.2.apk)** · [Hướng dẫn](ANDROID.md) · [Bản phát hành Android](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/tag/android-v1.1.2)
+**[Tải APK Android 1.1.3](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/download/android-v1.1.3/Yuu-Viet-Hoa-Android-1.1.3.apk)** · [Hướng dẫn](ANDROID.md) · [Bản phát hành Android](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/tag/android-v1.1.3)
 
-Chỉ cài được nếu Android cho chọn và ghi vào thư mục Paks của Silver Palace. Android 11 trở lên thường chặn `Android/data` và `Android/obb`. Chưa xác nhận game Android thực tế nạp được gói giao diện tham chiếu từ bản PC 1.0.0.17.
+**Chưa biết đường dẫn?** Mở Yuu, bấm **Tự tìm game**, cấp quyền bộ nhớ nếu đồng ý rồi quay lại. Bạn cũng có thể chọn riêng thư mục qua trình chọn Android. Khi tìm thấy Paks, bấm **Thử quyền ghi** để kiểm tra trước khi cài. Nếu đã cài gói 1.1.2, gỡ gói cũ trong Yuu rồi cài lại.
+
+Android 11 trở lên có thể chặn `Android/data` và `Android/obb` ngay cả khi bật Quản lý tất cả tệp. Nút **Xuất PAK** chỉ lưu tệp để chép thủ công nếu trình quản lý tệp sẵn có cho phép ghi vào đúng thư mục game. Chưa xác nhận game Android thực tế nạp được gói giao diện tham chiếu từ bản PC 1.0.0.17.
 
 <img src="giao-dien-android.png" alt="Màn hình chọn thư mục trên Android 15 mô phỏng" width="310">
 
