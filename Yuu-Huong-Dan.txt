@@ -1,0 +1,21 @@
+﻿YUU VIỆT HOÁ 1.1.0   •   SILVER PALACE 1.0.1.1
+Windows 10/11 x64   /   Bản thử nghiệm   /   13-12-2026
+
+1. Giải nén tệp ZIP và chạy Yuu-Viet-Hoa-Setup-1.1.0.exe. Bộ cài mặc định dùng D:\Sliver VietHoa. Có thể đổi nếu ổ D không tồn tại. Ứng dụng không cần Java, tài khoản, kết nối mạng hay phần mềm hỗ trợ.
+2. Trong game, chọn English cho phần chữ rồi thoát hẳn. Mở Yuu Việt Hoá. App tự dò C:\Program Files\SilverPalaceLauncherGlobal và thư mục con. Nếu cần, chọn thư mục Silver Palace hoặc kéo tệp chạy game vào cửa sổ.
+3. Bấm Kiểm tra để xem kết quả đối chiếu. Đây là bước tuỳ chọn, không ghi tệp vào game. Chọn Cài Việt hoá để kiểm tra lại, tạo gói và thêm vào thư mục Paks. Nếu đã cài bản trước, hãy bấm Gỡ Việt hoá trước rồi cài lại. Mở game từ trình khởi chạy như thường lệ và giữ English.
+4. Muốn trở về bản gốc, thoát game và bấm Gỡ Việt hoá. Làm điều này trước khi cập nhật game hoặc gỡ ứng dụng Yuu. Trình gỡ ứng dụng chỉ xoá các tệp của ứng dụng. Tệp báo cáo và biên nhận được giữ lại.
+
+DỮ LIỆU VÀ PHẠM VI
+Yuu đối chiếu mã và chuỗi tiếng Anh trong ba bảng c_en.data, c_startup_en.data, c_scenario_en.data với 29.408 mục tham chiếu từ phiên bản 1.0.0.17. Chỉ mục khớp cả hai mới dùng bản dịch. Những câu mới và câu thay đổi trong 1.0.1.1 vẫn là tiếng Anh. Không có bản dịch sẵn cho toàn bộ cập nhật. Các tên nhân vật đã nhận diện giữ theo nguyên bản. Tệp Yuu-Ten-Ky-Nang.csv liệt kê 105 mục tên kỹ năng đã đối chiếu. Game có thể có những phần chưa dịch, kể cả cốt truyện.
+
+Yuu dùng bảng rời hoặc PAK Unreal 8–11 đọc được, không mã hoá, ở dạng không nén, Zlib hoặc Gzip. Chưa hỗ trợ IoStore (.utoc / .ucas) hay nén Oodle. Gói tạo mới là SilverPalace\Content\Paks\pakchunk9999-YuuVietHoa-WindowsClient_99_P.pak. App kiểm tra SHA-256, không thay tệp gốc. Biên nhận, ảnh tuỳ chọn và đường dẫn gần nhất lưu trong %LOCALAPPDATA%\YuuVietHoa.
+
+BÁO CÁO
+Sau khi kiểm tra hoặc cài, bấm Xem báo cáo. Tệp Yuu-KiemTra-1.0.1.1-*.zip ở cạnh ứng dụng, hoặc trong %LOCALAPPDATA%\YuuVietHoa nếu thư mục ứng dụng không cho ghi. ZIP chứa thống kê kỹ thuật và, nếu có, mã cùng lời tiếng Anh mới trong Tieng-Anh-moi.json. Báo cáo không đính kèm thông tin đăng nhập, ảnh màn hình, đường dẫn cá nhân hay toàn bộ gói game. Bạn có thể kiểm tra nội dung rồi gửi ZIP trong cuộc trò chuyện nếu muốn hiệu đính. Ứng dụng không tự gửi dữ liệu.
+
+NẾU CÓ LỖI
+Mở game một lần, chọn English và thoát để tạo Version.txt. Đợi bản cập nhật hoàn tất. Nếu sai phiên bản, đã có mod, bảng không đọc được hoặc có nhiều nguồn xung đột, app sẽ từ chối cài. Nếu Windows chặn ghi vào Program Files, hãy kiểm tra quyền thư mục game. Không tắt biện pháp bảo vệ của Windows. Không tự đổi số phiên bản để ép cài.
+
+Giới hạn thử nghiệm
+Đã kiểm tra bằng dữ liệu tham chiếu và thư mục mô phỏng. Chưa có bộ dữ liệu game 1.0.1.1 thật để kiểm tra khả năng nạp gói, phông chữ hay mức độ bao phủ. Bộ cài chưa ký số. Bản mod không chính thức có thể vi phạm điều khoản và khiến tài khoản bị khoá. Chỉ sử dụng khi được phép. Dữ liệu gốc từ SilverPalaceTools Việt hóa 0.2.1 do người dùng cung cấp, có hiệu đính. Hình mặc định vẽ lại theo ảnh tham khảo. Kiểm tra quyền sử dụng trước khi phát hành lại.
