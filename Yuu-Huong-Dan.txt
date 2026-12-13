@@ -1,21 +1,26 @@
-﻿YUU VIỆT HOÁ 1.1.0   •   SILVER PALACE 1.0.1.1
-Windows 10/11 x64   /   Bản thử nghiệm   /   13-12-2026
+﻿YUU VIỆT HOÁ 1.1.1   •   SILVER PALACE 1.0.1.1
+Windows 10/11 x64   /   Bản thử nghiệm ngày 13-12-2026
 
-1. Giải nén tệp ZIP và chạy Yuu-Viet-Hoa-Setup-1.1.0.exe. Bộ cài mặc định dùng D:\Sliver VietHoa. Có thể đổi nếu ổ D không tồn tại. Ứng dụng không cần Java, tài khoản, kết nối mạng hay phần mềm hỗ trợ.
-2. Trong game, chọn English cho phần chữ rồi thoát hẳn. Mở Yuu Việt Hoá. App tự dò C:\Program Files\SilverPalaceLauncherGlobal và thư mục con. Nếu cần, chọn thư mục Silver Palace hoặc kéo tệp chạy game vào cửa sổ.
-3. Bấm Kiểm tra để xem kết quả đối chiếu. Đây là bước tuỳ chọn, không ghi tệp vào game. Chọn Cài Việt hoá để kiểm tra lại, tạo gói và thêm vào thư mục Paks. Nếu đã cài bản trước, hãy bấm Gỡ Việt hoá trước rồi cài lại. Mở game từ trình khởi chạy như thường lệ và giữ English.
-4. Muốn trở về bản gốc, thoát game và bấm Gỡ Việt hoá. Làm điều này trước khi cập nhật game hoặc gỡ ứng dụng Yuu. Trình gỡ ứng dụng chỉ xoá các tệp của ứng dụng. Tệp báo cáo và biên nhận được giữ lại.
+CÁCH DÙNG
+1. Đóng Yuu cũ. Chạy Yuu-Viet-Hoa-1.1.1.exe trực tiếp. Nếu muốn có lối tắt, dùng Yuu-Viet-Hoa-Setup-1.1.1.exe. Thư mục cài ứng dụng mặc định là D:\Sliver VietHoa. Chỉ cần chọn một trong hai tệp.
+2. Trong game, chọn English cho phần chữ rồi thoát hẳn. Mở Yuu. Ứng dụng tự tìm game trong C:\Program Files\SilverPalaceLauncherGlobal. Có thể kéo thư mục Silver Palace hoặc tệp chạy game vào cửa sổ.
+3. Chọn Kiểm tra nếu muốn xem nguồn dịch trước. Thao tác này không cài tệp. Chọn Cài Việt hoá để bắt đầu. Khi cả ba chỉ mục PAK đều mã hoá, hãy đọc kỹ hộp thoại xác nhận bên dưới. Chọn Không để huỷ mà không ghi gì vào game.
+4. Nếu Yuu báo đã ghi và xác minh gói, mở game từ trình khởi chạy, giữ English và kiểm tra menu cùng kỹ năng. Yuu chỉ xác minh tệp trên ổ đĩa. Game có thể không nạp gói, thiếu chữ hoặc không khởi động được.
+5. Khi có lỗi, hãy đóng game và chọn Gỡ Việt hoá trong Yuu. Cũng nên làm vậy trước khi cập nhật game hoặc gỡ ứng dụng. Trình gỡ ứng dụng chỉ gỡ Yuu. Nếu bản cũ dừng trước khi ghi tệp thì không cần gỡ gói.
 
-DỮ LIỆU VÀ PHẠM VI
-Yuu đối chiếu mã và chuỗi tiếng Anh trong ba bảng c_en.data, c_startup_en.data, c_scenario_en.data với 29.408 mục tham chiếu từ phiên bản 1.0.0.17. Chỉ mục khớp cả hai mới dùng bản dịch. Những câu mới và câu thay đổi trong 1.0.1.1 vẫn là tiếng Anh. Không có bản dịch sẵn cho toàn bộ cập nhật. Các tên nhân vật đã nhận diện giữ theo nguyên bản. Tệp Yuu-Ten-Ky-Nang.csv liệt kê 105 mục tên kỹ năng đã đối chiếu. Game có thể có những phần chưa dịch, kể cả cốt truyện.
+NGUỒN BẢN DỊCH
+• Nếu đọc được bảng tiếng Anh, Yuu chỉ dịch mục khớp cả mã và câu gốc. Câu mới hoặc đã sửa vẫn giữ tiếng Anh.
+• Nếu mọi chỉ mục PAK đều mã hoá và không có bảng rời, Yuu kiểm tra gói tiếng Việt có sẵn và hỏi bạn trước khi cài thử. Gói dùng dữ liệu 1.0.0.17, gồm 29.408 mục với 28.329 mục đã đổi. Yuu không đọc được bảng mới để đối chiếu ở chế độ này. Có thể thiếu hoặc sai nội dung của 1.0.1.1. Chọn Không nếu bạn muốn chờ bản đã đối chiếu.
+• Những tên nhân vật đã nhận diện giữ theo nguyên bản. Bản dịch chưa bao gồm toàn bộ cốt truyện. Bộ cài kèm bảng 105 mục tên kỹ năng đã đối chiếu.
 
-Yuu dùng bảng rời hoặc PAK Unreal 8–11 đọc được, không mã hoá, ở dạng không nén, Zlib hoặc Gzip. Chưa hỗ trợ IoStore (.utoc / .ucas) hay nén Oodle. Gói tạo mới là SilverPalace\Content\Paks\pakchunk9999-YuuVietHoa-WindowsClient_99_P.pak. App kiểm tra SHA-256, không thay tệp gốc. Biên nhận, ảnh tuỳ chọn và đường dẫn gần nhất lưu trong %LOCALAPPDATA%\YuuVietHoa.
+TỆP VÀ BÁO CÁO
+Yuu chỉ thêm một tệp riêng SilverPalace\Content\Paks\pakchunk9999-YuuVietHoa-WindowsClient_99_P.pak. Biên nhận SHA-256, đường dẫn game gần nhất và ảnh tuỳ chọn lưu trong %LOCALAPPDATA%\YuuVietHoa. Không ghi đè tệp PAK gốc.
 
-BÁO CÁO
-Sau khi kiểm tra hoặc cài, bấm Xem báo cáo. Tệp Yuu-KiemTra-1.0.1.1-*.zip ở cạnh ứng dụng, hoặc trong %LOCALAPPDATA%\YuuVietHoa nếu thư mục ứng dụng không cho ghi. ZIP chứa thống kê kỹ thuật và, nếu có, mã cùng lời tiếng Anh mới trong Tieng-Anh-moi.json. Báo cáo không đính kèm thông tin đăng nhập, ảnh màn hình, đường dẫn cá nhân hay toàn bộ gói game. Bạn có thể kiểm tra nội dung rồi gửi ZIP trong cuộc trò chuyện nếu muốn hiệu đính. Ứng dụng không tự gửi dữ liệu.
+Sau khi kiểm tra hoặc cài, bấm Xem báo cáo. Tệp Yuu-KiemTra-1.0.1.1-*.zip nằm cạnh ứng dụng hoặc trong %LOCALAPPDATA%\YuuVietHoa. Kiem-tra.json ghi kết quả thao tác. Nếu Mode là embedded, Read và Changed bằng 0 vì Yuu không đọc được bảng của game. Hãy xem BundleSource, BundleTranslated, Outcome và PatchSHA256. Kết quả installed_file_verified chỉ xác nhận tệp trên đĩa. GameLoadVerified luôn là false vì Yuu không theo dõi game. Nếu có câu mới, Tieng-Anh-moi.json sẽ chứa mã và lời tiếng Anh. Yuu không tự gửi dữ liệu.
 
-NẾU CÓ LỖI
-Mở game một lần, chọn English và thoát để tạo Version.txt. Đợi bản cập nhật hoàn tất. Nếu sai phiên bản, đã có mod, bảng không đọc được hoặc có nhiều nguồn xung đột, app sẽ từ chối cài. Nếu Windows chặn ghi vào Program Files, hãy kiểm tra quyền thư mục game. Không tắt biện pháp bảo vệ của Windows. Không tự đổi số phiên bản để ép cài.
+KHI CÓ LỖI
+Đợi game cập nhật xong, mở game một lần, chọn English rồi thoát. Bấm F5 để dò lại. Nếu Windows chặn ghi vào Program Files, hãy kiểm tra quyền ghi thư mục game. Giữ nguyên các biện pháp bảo vệ của Windows. Nếu đã có bản mod khác, dùng đúng công cụ đã cài nó để gỡ trước. Khi cần hỗ trợ, gửi Kiem-tra.json sau khi bấm Cài Việt hoá và cho biết game có mở được hay không.
 
-Giới hạn thử nghiệm
-Đã kiểm tra bằng dữ liệu tham chiếu và thư mục mô phỏng. Chưa có bộ dữ liệu game 1.0.1.1 thật để kiểm tra khả năng nạp gói, phông chữ hay mức độ bao phủ. Bộ cài chưa ký số. Bản mod không chính thức có thể vi phạm điều khoản và khiến tài khoản bị khoá. Chỉ sử dụng khi được phép. Dữ liệu gốc từ SilverPalaceTools Việt hóa 0.2.1 do người dùng cung cấp, có hiệu đính. Hình mặc định vẽ lại theo ảnh tham khảo. Kiểm tra quyền sử dụng trước khi phát hành lại.
+Yuu hỗ trợ ba bảng c_en.data, c_startup_en.data và c_scenario_en.data, ở dạng rời hoặc trong PAK Unreal 8–11 đọc được với dữ liệu không nén, Zlib hoặc Gzip. Không hỗ trợ đọc bảng mã hoá, IoStore hay Oodle. Đã thử trên dữ liệu mô phỏng. Chưa xác minh trong game 1.0.1.1 thật. Bản mod không chính thức có thể vi phạm điều khoản và khiến tài khoản bị khoá. Chỉ sử dụng khi được phép. Các tệp EXE chưa ký số.
+
+Dữ liệu tham chiếu từ SilverPalaceTools Việt hóa 0.2.1 có hiệu đính. Hình mặc định vẽ lại theo ảnh tham khảo. Nhấn F1 trong ứng dụng để xem hướng dẫn và giấy phép.

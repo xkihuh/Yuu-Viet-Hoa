@@ -1,28 +1,29 @@
 # Yuu Việt Hoá
 
-Ứng dụng Windows x64 cài và gỡ gói tiếng Việt cho giao diện Silver Palace. Ứng dụng làm việc ngoại tuyến, giữ nguyên tệp gốc và chỉ thêm một gói PAK khi dữ liệu tương thích.
+Ứng dụng Windows x64 cài và gỡ bản Việt hoá giao diện Silver Palace. Yuu hoạt động ngoại tuyến và thêm một tệp PAK riêng vào thư mục game.
 
-**[Tải bộ cài ZIP](https://raw.githubusercontent.com/xkihuh/Yuu-Viet-Hoa/main/downloads/Yuu-Setup-Game-1.0.1.1.zip)** · **[Tải bản chạy trực tiếp](https://raw.githubusercontent.com/xkihuh/Yuu-Viet-Hoa/main/downloads/Yuu-Portable-Game-1.0.1.1.zip)** · **[Xem bản phát hành](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/tag/v1.1.0)**
+**[Tải Yuu 1.1.1 để chạy ngay (.exe)](https://raw.githubusercontent.com/xkihuh/Yuu-Viet-Hoa/main/downloads/Yuu-Viet-Hoa-1.1.1.exe)** · [Tải bộ cài (.exe)](https://raw.githubusercontent.com/xkihuh/Yuu-Viet-Hoa/main/downloads/Yuu-Viet-Hoa-Setup-1.1.1.exe) · [Bản phát hành](https://github.com/xkihuh/Yuu-Viet-Hoa/releases)
 
-![Giao diện mô phỏng của Yuu Việt Hoá](giao-dien.png)
+> **Bản thử nghiệm cho game 1.0.1.1.** Khi mọi chỉ mục PAK đều mã hoá, Yuu sẽ hỏi trước khi cài thử gói 1.0.0.17. Chưa xác nhận game 1.0.1.1 nạp được gói này. Các mục mới hoặc đã thay đổi có thể bị thiếu hoặc hiển thị sai.
 
-## Yuu Việt Hoá 1.1.0 cho Silver Palace 1.0.1.1
+![Giao diện của Yuu Việt Hoá 1.1.1 trên thư mục game mô phỏng](giao-dien.png)
 
-**Bản thử nghiệm trên Windows 10/11 x64.** Đã kiểm tra thao tác cài và gỡ với thư mục mô phỏng. Chưa xác nhận trên game 1.0.1.1 thật.
+## Cài và gỡ
 
-Chọn một trong hai bản ZIP dưới đây để tải cho Windows 64-bit.
+1. Tắt Yuu cũ. Trong game, đặt ngôn ngữ chữ thành **English** rồi thoát hẳn.
+2. Mở **Yuu-Viet-Hoa-1.1.1.exe**. Nút **Kiểm tra** chỉ kiểm tra dữ liệu. Bấm **Cài Việt hoá** để cài. Có thể chọn **Không** khi Yuu hỏi dùng gói cũ.
+3. Mở game từ trình khởi chạy và kiểm tra chữ. Nếu game không vào được hoặc chữ hiển thị sai, đóng game rồi bấm **Gỡ Việt hoá** trong Yuu.
 
-| Tệp | Cách dùng |
-| --- | --- |
-| **[Tải bộ cài ZIP](https://raw.githubusercontent.com/xkihuh/Yuu-Viet-Hoa/main/downloads/Yuu-Setup-Game-1.0.1.1.zip)** | Giải nén và mở trình cài. Thư mục mặc định là `D:\Sliver VietHoa`. |
-| **[Tải bản chạy trực tiếp](https://raw.githubusercontent.com/xkihuh/Yuu-Viet-Hoa/main/downloads/Yuu-Portable-Game-1.0.1.1.zip)** | Giải nén toàn bộ và chạy `Yuu Việt Hoá.exe`. |
+Chỉ tải một EXE. Bộ cài tuỳ chọn tạo lối tắt và mặc định đặt ứng dụng ở `D:\Sliver VietHoa`. Nhấn **F1** để mở hướng dẫn ngay trong Yuu.
 
-[Xem mã kiểm tra SHA-256](https://raw.githubusercontent.com/xkihuh/Yuu-Viet-Hoa/main/downloads/SHA256SUMS.txt)
+## Phạm vi bản dịch và kiểm thử
 
-Chọn **English** trong game rồi thoát hẳn. Mở Yuu, chọn **Kiểm tra** và xem kết quả trước khi bấm **Cài Việt hoá**. Gỡ bản dịch trong Yuu trước khi cập nhật game hoặc gỡ ứng dụng.
+- Khi đọc được dữ liệu game, Yuu chỉ dịch các mục trùng mã và câu tiếng Anh. Những câu mới hoặc đã thay đổi vẫn là tiếng Anh.
+- Gói đi kèm dùng dữ liệu 1.0.0.17, gồm 29.408 mục, trong đó 28.329 mục đã đổi. Các tên nhân vật đã nhận diện giữ theo nguyên bản. Bản dịch chưa bao gồm toàn bộ cốt truyện.
+- Đã kiểm thử tệp EXE trong Wine với 3 PAK mô phỏng có cờ mã hoá chỉ mục. Khi huỷ, không có PAK mới. Khi cài, công cụ đọc PAK độc lập trích xuất được đủ ba bảng ngôn ngữ. Sau khi gỡ, mã SHA-256 của các PAK gốc không đổi.
+- **Đã xác minh** trong giao diện là kết quả kiểm tra tệp trên ổ đĩa. Yuu không theo dõi game để xác nhận hiển thị chữ.
 
-Yuu chỉ dịch các mục khớp cả mã và nội dung tiếng Anh với dữ liệu tham chiếu. Câu mới hoặc đã thay đổi vẫn hiển thị tiếng Anh. Bản dịch chưa bao gồm toàn bộ cốt truyện.
+Các EXE chưa ký số. Mod không chính thức có thể vi phạm điều khoản và khiến tài khoản bị khoá. Chỉ sử dụng khi được phép. Dữ liệu tham chiếu từ SilverPalaceTools Việt hóa 0.2.1. Yuu là ứng dụng độc lập.
 
-Bộ cài chưa ký số. Dùng mod có thể vi phạm điều khoản game và khiến tài khoản bị khoá. Dữ liệu tham chiếu từ SilverPalaceTools Việt hóa 0.2.1. Đây là ứng dụng độc lập, không có liên kết với nhà phát hành game.
+[Mã SHA-256](downloads/SHA256SUMS-1.1.1.txt) · [Hướng dẫn đầy đủ](Yuu-Huong-Dan.txt) · [Nguồn và giấy phép](Yuu-Giay-Phep.txt)
 
-[Xem hướng dẫn đầy đủ](Yuu-Huong-Dan.txt) · [Nguồn và giấy phép](Yuu-Giay-Phep.txt)
