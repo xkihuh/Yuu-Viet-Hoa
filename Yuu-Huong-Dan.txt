@@ -1,26 +1,30 @@
-﻿YUU VIỆT HOÁ 1.1.2   •   SILVER PALACE 1.0.1.1
+﻿YUU VIỆT HOÁ 1.1.3   •   SILVER PALACE 1.0.1.1
 Windows 10/11 x64   /   Bản thử nghiệm ngày 13-12-2026
 
 CÁCH DÙNG
-1. Đóng Yuu cũ. Chạy Yuu-Viet-Hoa-1.1.2.exe trực tiếp. Nếu muốn có lối tắt, dùng Yuu-Viet-Hoa-Setup-1.1.2.exe. Thư mục cài ứng dụng mặc định là D:\Sliver VietHoa. Chỉ cần chọn một trong hai tệp.
+1. Đóng Yuu cũ. Chạy Yuu-Viet-Hoa-1.1.3.exe trực tiếp. Nếu muốn có lối tắt, dùng Yuu-Viet-Hoa-Setup-1.1.3.exe. Thư mục cài ứng dụng mặc định là D:\Sliver VietHoa. Chỉ cần chọn một trong hai tệp.
 2. Trong game, chọn English cho phần chữ rồi thoát hẳn. Mở Yuu. Ứng dụng tự tìm game trong C:\Program Files\SilverPalaceLauncherGlobal. Có thể kéo thư mục Silver Palace hoặc tệp chạy game vào cửa sổ.
-3. Chọn Kiểm tra nếu muốn xem nguồn dịch trước. Thao tác này không cài tệp. Chọn Cài Việt hoá để bắt đầu. Nếu mọi chỉ mục PAK đều mã hoá, hãy đọc kỹ hộp thoại xác nhận. Chọn Không để huỷ mà không ghi gì vào game.
+3. Nếu thấy nút Gỡ Việt hoá, bấm nút này để gỡ gói cũ rồi chọn Cài Việt hoá. Chọn Kiểm tra nếu muốn xem nguồn dịch trước. Thao tác này không cài tệp. Chọn Cài Việt hoá để bắt đầu. Nếu mọi chỉ mục PAK đều mã hoá, hãy đọc kỹ hộp thoại xác nhận. Chọn Không để huỷ mà không ghi gì vào game.
 4. Nếu Windows từ chối ghi vào thư mục Paks trong Program Files, Yuu có thể xin quyền quản trị qua hộp thoại Windows (UAC). Kiểm tra tệp EXE và chỉ chọn Có nếu tin cậy. Nếu huỷ, Yuu sẽ dừng. Khi gỡ gói cũng có thể cần cấp quyền. Bạn không cần chạy toàn bộ ứng dụng bằng quyền quản trị.
 5. Nếu Yuu báo đã ghi và xác minh gói, mở game từ trình khởi chạy, giữ English và kiểm tra menu cùng kỹ năng. Yuu chỉ xác minh tệp trên ổ đĩa. Game có thể không nạp gói, thiếu chữ hoặc không khởi động được.
 6. Khi có lỗi, hãy đóng game và chọn Gỡ Việt hoá trong Yuu. Cũng nên làm vậy trước khi cập nhật game hoặc gỡ ứng dụng. Trình gỡ ứng dụng chỉ gỡ Yuu. Nếu bản cũ dừng trước khi ghi tệp thì không cần gỡ gói.
+
+HIỆU ĐÍNH 1.1.3
+Nhấn giữ chỉ có tác dụng khi đang giữ nút. Với Giữ rồi thả, hãy giữ đủ lâu trước khi buông nút. Nhấn để bật/tắt chuyển trạng thái sau mỗi lần nhấn.
+Đã sửa 349 mục so với Yuu 1.1.2, trong đó có 105 mô tả kỹ năng của 21 nhân vật.
 
 QUYỀN THƯ MỤC
 Yuu chỉ xin quyền để cài hoặc gỡ gói đi kèm tại vị trí game mặc định trong C:\Program Files\SilverPalaceLauncherGlobal. Bước Kiểm tra không yêu cầu quyền quản trị. Tiến trình có quyền chỉ xử lý gói Yuu có sẵn với tên cố định và mã SHA-256 đã biết. Yuu không đổi quyền thư mục hay tắt bảo vệ của Windows. Nếu không ghi được biên nhận, Yuu vẫn nhận diện gói đi kèm qua tên và SHA-256. Các gói tạo từ bảng đọc được vẫn cần biên nhận riêng.
 
 NGUỒN BẢN DỊCH
 • Nếu đọc được bảng tiếng Anh, Yuu chỉ dịch mục khớp cả mã và câu gốc. Câu mới hoặc đã sửa vẫn giữ tiếng Anh.
-• Nếu mọi chỉ mục PAK đều mã hoá và không có bảng rời, Yuu kiểm tra gói tiếng Việt có sẵn và hỏi bạn trước khi cài thử. Gói dùng dữ liệu 1.0.0.17, gồm 29.408 mục với 28.329 mục đã đổi. Yuu không đọc được bảng mới để đối chiếu ở chế độ này. Có thể thiếu hoặc sai nội dung của 1.0.1.1. Chọn Không nếu bạn muốn chờ bản đã đối chiếu.
+• Nếu mọi chỉ mục PAK đều mã hoá và không có bảng rời, Yuu kiểm tra gói tiếng Việt có sẵn và hỏi bạn trước khi cài thử. Gói dùng dữ liệu 1.0.0.17, gồm 29.408 mục với 28.342 mục đã đổi. Yuu không đọc được bảng mới để đối chiếu ở chế độ này. Có thể thiếu hoặc sai nội dung của 1.0.1.1. Chọn Không nếu bạn muốn chờ bản đã đối chiếu.
 • Những tên nhân vật đã nhận diện giữ theo nguyên bản. Bản dịch chưa bao gồm toàn bộ cốt truyện. Bộ cài kèm bảng 105 mục tên kỹ năng đã đối chiếu.
 
 TỆP VÀ BÁO CÁO
 Yuu chỉ thêm một tệp riêng SilverPalace\Content\Paks\pakchunk9999-YuuVietHoa-WindowsClient_99_P.pak. Biên nhận SHA-256, đường dẫn game gần nhất và ảnh tuỳ chọn lưu trong %LOCALAPPDATA%\YuuVietHoa. Không ghi đè tệp PAK gốc.
 
-Sau khi kiểm tra, cài hoặc gỡ, bấm Xem báo cáo. Với gói đi kèm, kết quả cài đặt nằm trong tệp Yuu-1.1.2-install-Kiem-tra-*.json cạnh ứng dụng hoặc trong thư mục dữ liệu Yuu của tài khoản. Tệp check chỉ ghi kết quả kiểm tra. Tệp remove ghi kết quả gỡ. Nếu có câu mới cần đối chiếu, Yuu tạo ZIP gồm Kiem-tra.json và Tieng-Anh-moi.json. Yuu không tự gửi dữ liệu.
+Sau khi kiểm tra, cài hoặc gỡ, bấm Xem báo cáo. Với gói đi kèm, kết quả cài đặt nằm trong tệp Yuu-1.1.3-install-Kiem-tra-*.json cạnh ứng dụng hoặc trong thư mục dữ liệu Yuu của tài khoản. Tệp check chỉ ghi kết quả kiểm tra. Tệp remove ghi kết quả gỡ. Nếu có câu mới cần đối chiếu, Yuu tạo ZIP gồm Kiem-tra.json và Tieng-Anh-moi.json. Yuu không tự gửi dữ liệu.
 
 Khi Mode là embedded, Read và Changed bằng 0 vì Yuu không đọc được bảng trong game. Xem Outcome và PatchSHA256 để biết kết quả cài. installed_file_verified chỉ xác nhận tệp trên đĩa. GameLoadVerified luôn là false vì Yuu không theo dõi game.
 Stage ghi bước dừng. Ví dụ create_temp là tạo tệp tạm trong Paks, publish_pak là đưa tệp vào đúng tên, save_receipt là lưu biên nhận. SystemCode là mã lỗi hệ thống ở lần thử đầu tiên. Nếu Access là completed, Yuu đã xử lý thành công sau khi được cấp quyền. Nếu Access là cancelled hoặc denied, yêu cầu đã bị huỷ hoặc từ chối.
