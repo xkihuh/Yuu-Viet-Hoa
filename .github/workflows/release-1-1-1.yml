@@ -1,0 +1,34 @@
+name: Attach verified 1.1.1 executables
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/release-1-1-1.yml
+permissions:
+  contents: write
+jobs:
+  upload:
+    if: github.repository == 'xkihuh/Yuu-Viet-Hoa' && github.event.before == 'cfdbc0f318133b260d1b94da67a061355661c28d'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check the two pinned downloads
+        shell: bash
+        run: |
+          set -euo pipefail
+          base="https://raw.githubusercontent.com/xkihuh/Yuu-Viet-Hoa/cfdbc0f318133b260d1b94da67a061355661c28d/downloads"
+          for file in Yuu-Viet-Hoa-1.1.1.exe Yuu-Viet-Hoa-Setup-1.1.1.exe; do
+            curl -fsSL --retry 3 "$base/$file" -o "$file"
+          done
+          sha256sum --check - <<'SUMS'
+          47a80e5ae0048a7b70c79f69d8673624917464937be58038a8ea297c742ba10d  Yuu-Viet-Hoa-1.1.1.exe
+          9ceeb0cdd41e87e1912d2cfd2c305c65fb6ed5b880f4a520541d4e34afd2eef5  Yuu-Viet-Hoa-Setup-1.1.1.exe
+          SUMS
+      - name: Attach both files to the 1.1.1 draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(gh api repos/xkihuh/Yuu-Viet-Hoa/releases/479994542 --jq '[.tag_name,.draft] | @tsv')" = $'v1.1.1\ttrue'
+          gh release upload v1.1.1 Yuu-Viet-Hoa-1.1.1.exe Yuu-Viet-Hoa-Setup-1.1.1.exe --repo xkihuh/Yuu-Viet-Hoa
