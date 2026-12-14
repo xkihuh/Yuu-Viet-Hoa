@@ -1,4 +1,4 @@
-﻿YUU VIỆT HOÁ 1.2.5   •   SILVER PALACE GLOBAL   •   WINDOWS X64
+﻿YUU VIỆT HOÁ 1.2.6   •   SILVER PALACE GLOBAL   •   WINDOWS X64
 
 CÀI LẦN ĐẦU
 1. Chọn một tệp. Bản EXE chạy trực tiếp và bộ Setup đều kèm bản dịch và mô hình ngoại tuyến. Bạn không cần cài bản cũ, Python, phần mềm dịch hay sao chép PAK.
@@ -12,16 +12,17 @@ Thoát hẳn game, bấm Cập nhật gói trong Yuu rồi Kiểm Tra. Lựa ch�
 
 NỘI DUNG VÀ CÁCH KIỂM TRA
 • Đích kiểm tra là game 1.0.1.5. Gói tham chiếu có 15 bảng, gồm giao diện, khởi động, cốt truyện, nhiệm vụ và 11 bảng chương có chữ. Thư, tin nhắn, kỹ năng, sự kiện và phụ đề được xử lý khi nằm trong các bảng này. Tên nhân vật, địa danh và những cách gọi riêng đã nhận diện được giữ theo tiếng Anh.
-• Với chỉ mục mã hoá, Yuu đối chiếu tệp EnglishText và EnglishChapter theo SHA-256 với tài nguyên chữ 1.0.0.20 của bộ cài Global 1.0.1.0. Thiếu hoặc sai bảng chương thì để game dùng bản gốc của chương đó. Nếu thiếu gói tiếng Anh chính, mở game, chọn English và tải đủ tài nguyên. Nếu gói chính không khớp, Yuu dừng trước khi ghi.
+• Bộ dữ liệu 1.0.1.5 gồm 64.883 mục, trong đó 60.003 mục khác văn bản gốc. Gồm 108 mục khởi động mới. Bốn bảng không có câu chữ được giữ nguyên. Yuu đối chiếu SHA-256 của tệp hoặc phần dữ liệu đóng gói, kể cả khi có nhiều bản EnglishText cùng tên.
+• Nếu chỉ một số bảng khớp, Yuu báo Còn thiếu và giữ nguyên bảng chưa xác minh. Khi giao diện chính không khớp trên 1.0.1.5 nhưng có chương khớp, gói có thể chỉ gồm các chương đã xác minh, bảng khởi động, nhiệm vụ và cốt truyện chung. Nếu thấy Còn thiếu, chọn In Log Lỗi để đối chiếu. Nếu có dấu hiệu mất chữ, đóng game và chọn Gỡ Việt hoá.
 • 11/11 nghĩa là đã đối chiếu được 11 bảng theo chương của bộ tham chiếu. Con số này không chứng minh game đã nạp PAK hay mọi câu đều đúng. Bản dịch có sử dụng dịch máy và hiệu đính, có thể sai nghĩa hoặc xưng hô. Tệp nguồn mới, văn bản máy chủ gửi riêng, chữ trong hình hoặc video và gói mã hoá chưa nhận diện có thể chưa dịch được.
 • Khi game cập nhật, tắt game và mở Yuu. Bấm Cập nhật gói để đối chiếu lại. Nếu muốn tự động, vào Cập nhật ở thanh trên rồi bật Tự cập nhật ứng dụng và bản dịch. Mỗi lần mở, Yuu sẽ kiểm tra và có thể thay gói đã cài khi đã nhận diện và game đang đóng. Yuu không chạy nền khi bạn đóng ứng dụng.
 • Với bảng c_*_en.data cùng cấu trúc đọc được từ thư mục game hoặc PAK được hỗ trợ, ưu tiên câu khớp mã và nguyên văn, rồi bản dịch có cùng nội dung, sau đó dùng bộ dịch Anh–Việt ngay trên máy. Câu có biến phức tạp, tên riêng hoặc định dạng không xác minh được sẽ giữ nguyên. Đối chiếu lại bằng Kiểm Tra. Chỉ hỗ trợ các bản 1.x từ 1.0.1.5 với dữ liệu tương thích. Yuu không thể tự dịch câu chưa đọc được. Không tải văn bản game hay dữ liệu tài khoản lên máy chủ dịch.
 
 QUYỀN RIÊNG TƯ VÀ LOG
 • Ẩn mẫu UID thay sáu mẫu văn bản trong gói đầy đủ. Chữ và số do game vẽ riêng có thể vẫn hiện ở góc màn hình. Kiểm tra trước khi chia sẻ ảnh. Tính năng này không ngăn khoá tài khoản.
-• Kiểm Tra hiển thị trên màn hình. Chỉ In Log Lỗi mới lưu báo cáo JSON cạnh EXE, trên Desktop hoặc trong thư mục dữ liệu của Yuu. Yuu không tự gửi báo cáo. GameLoadVerified luôn là false vì app chỉ xác minh tệp trên đĩa.
+• Kiểm Tra hiển thị trên màn hình. Chỉ In Log Lỗi mới lưu báo cáo JSON cạnh EXE, trên Desktop hoặc trong thư mục dữ liệu của Yuu. Yuu không tự gửi báo cáo. GameLoadVerified luôn là false vì app chỉ xác minh tệp trên đĩa. Mục LanguageFiles ghi tên chuẩn, phiên bản thư mục tài nguyên nếu có, số byte, SHA-256 và kết quả đối chiếu của từng PAK tiếng Anh. Báo cáo không chứa đường dẫn cá nhân.
 • Từ 1.2.5, cả bản cài và bản chạy trực tiếp đều tải tệp ứng dụng, thay tại chỗ và mở lại Yuu. Không chạy lại Setup. Lối tắt và thư mục game được giữ nguyên. Khi không thể khởi động bản mới, Yuu thử khôi phục tệp cũ.
 • Cập nhật ứng dụng lấy EXE từ https://github.com/xkihuh/Yuu-Viet-Hoa/releases và đối chiếu kích thước cùng SHA-256 của GitHub. Tự động cài bản mới mặc định tắt. Khi bật, Yuu có thể tải và chạy bản mới khi mở ứng dụng, không hỏi lại.
 • EXE chưa ký số. Mod không chính thức có thể vi phạm điều khoản và khiến tài khoản bị khoá. Chỉ dùng khi được phép. Chưa kiểm chứng hiển thị trong game thật.
 
-Nguồn tham chiếu gồm SilverPalaceTools Việt hóa 0.2.1, 1.0.0.17-vi.3 và dữ liệu văn bản Global. Mô hình OPUS-MT Anh–Việt của Jörg Tiedemann và Santhosh Thottingal (EAMT 2020) qua Argos Translate 1.9, chuyển đổi cho bộ suy luận ngoại tuyến của Yuu. CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Nguồn tham chiếu gồm SilverPalaceTools Việt hóa 0.2.1, 1.0.0.17-vi.3, 1.0.1.5-vi.4 và dữ liệu văn bản Global. Mô hình OPUS-MT Anh–Việt của Jörg Tiedemann và Santhosh Thottingal (EAMT 2020) qua Argos Translate 1.9, chuyển đổi cho bộ suy luận ngoại tuyến của Yuu. CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
