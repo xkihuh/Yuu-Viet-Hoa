@@ -1,14 +1,14 @@
-# Yuu Việt Hoá Android 1.2.1
+# Yuu Việt Hoá Android 1.2.3
 
 ## Android 8 trở lên · Silver Palace Global
 
-**[Tải trực tiếp Yuu Việt Hoá Android 1.2.1 (.apk)](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/download/android-v1.2.1/Yuu-Viet-Hoa-Android-1.2.1.apk)**
+**[Tải trực tiếp Yuu Việt Hoá Android 1.2.3 (.apk)](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/download/android-v1.2.3/Yuu-Viet-Hoa-Android-1.2.3.apk)**
 
 ### Cập nhật ứng dụng
 
 - Yuu tự kiểm tra các bản Android chính thức trên GitHub khi mở. Vào **Cập nhật** và bật **Tự tải bản cập nhật** để tự tải qua Wi-Fi hoặc dữ liệu di động. Tuỳ chọn này mặc định tắt.
 - Yuu kiểm tra dung lượng, SHA-256, tên ứng dụng, phiên bản và chứng chỉ ký trước khi mở trình cài Android. Android có thể yêu cầu bạn cho phép cài từ nguồn này và xác nhận cập nhật.
-- Cùng chữ ký với Yuu 1.2.0 và 1.1.4. Nếu đang dùng 1.2.0, chọn **Cập nhật** hoặc tải APK tại đây.
+- Cùng chữ ký với Yuu 1.2.2. Nếu đang dùng 1.2.2, chọn **Cập nhật** hoặc tải APK tại đây.
 
 ### Ẩn UID
 
@@ -18,11 +18,11 @@ Gói thay thế có thể khác bản dịch thông thường hoặc không đư
 
 ### Cài bản dịch
 
-Chọn **English** trong game rồi thoát hẳn. Mở Shizuku qua ADB, bấm **Tìm bằng Shizuku** trong Yuu rồi chọn **Cài Việt hoá**. Nên để trống ít nhất 1 GB. Gói tham chiếu 1.0.0.17 có thể thiếu nội dung mới của game 1.0.1.1.
+Chọn **English** trong game rồi thoát hẳn. Mở Shizuku qua ADB, bấm **Tìm bằng Shizuku** trong Yuu. Nếu đã có gói cũ hãy **Gỡ Việt hoá** sau đó **Cài Việt hoá**. Cập nhật APK không tự thay gói trong game. Nên để trống ít nhất 1 GB. Gói tham chiếu 1.0.0.17 có thể thiếu nội dung mới của game 1.0.1.5.
 
-Đã qua 34 bài kiểm tra xử lý tệp và 9 bài kiểm tra Android mô phỏng. Chưa xác nhận hiển thị UID và cài cập nhật trên điện thoại thật.
+Đã qua 36 bài kiểm tra xử lý tệp và 9 bài kiểm tra Android mô phỏng. Chưa xác nhận hiển thị UID và cài cập nhật trên điện thoại thật.
 
-[Hướng dẫn](https://github.com/xkihuh/Yuu-Viet-Hoa/blob/main/ANDROID.md) · [SHA-256](https://github.com/xkihuh/Yuu-Viet-Hoa/blob/main/downloads/SHA256SUMS-Android-1.2.1.txt)
+[Hướng dẫn](https://github.com/xkihuh/Yuu-Viet-Hoa/blob/main/ANDROID.md) · [SHA-256](https://github.com/xkihuh/Yuu-Viet-Hoa/blob/main/downloads/SHA256SUMS-Android-1.2.3.txt)
 
 ### Kết nối và quyền Android
 
@@ -34,4 +34,6 @@ Chọn **English** trong game rồi thoát hẳn. Mở Shizuku qua ADB, bấm **
 
 ### Nguồn và giới hạn
 
-Gói Android ASTC thường dùng dữ liệu SilverPalaceTools 0.3.5, phiên bản 1.0.0.17-vi.2. Gói Yuu thay thế dùng bảng chữ 1.0.0.17 có hiệu đính từ dữ liệu 0.2.1. [Shizuku API](https://github.com/RikkaApps/Shizuku-API) của RikkaW dùng giấy phép MIT, kèm trong APK. Yuu là ứng dụng cộng đồng độc lập.
+Gói truyện riêng chứa ba bảng chương cùng bảng hội thoại có bổ sung 17.754 mã tham chiếu. Dữ liệu từ SilverPalaceTools 1.0.0.17-vi.3 có hiệu đính. Các bảng chương được dựng theo cấu trúc tham chiếu. Chưa kiểm chứng game 1.0.1.5 có đọc các bảng này, cũng chưa dịch đủ mọi nhiệm vụ. Cài thủ công dùng tệp gộp.
+
+Gói Android ASTC thông thường dùng dữ liệu SilverPalaceTools 0.3.5, phiên bản 1.0.0.17-vi.2. Gói Yuu thay thế dùng bảng chữ 1.0.0.17 có hiệu đính từ dữ liệu 0.2.1. [Shizuku API](https://github.com/RikkaApps/Shizuku-API) của RikkaW dùng giấy phép MIT, kèm trong APK. Yuu là ứng dụng cộng đồng độc lập.
