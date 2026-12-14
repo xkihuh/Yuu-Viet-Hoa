@@ -2,7 +2,7 @@
 
 Ứng dụng cài và gỡ bản Việt hoá giao diện và lời thoại Silver Palace cho Android và Windows x64. Bạn có thể cài và gỡ gói ngoại tuyến. Cả hai bản kiểm tra cập nhật qua GitHub khi mở.
 
-**Lưu ý cho bản game 1.0.1.5** Việc cập nhật ứng dụng không tự thay gói đang cài. Bản PC 1.2.2 có báo cáo phụ đề vẫn hiện tiếng Anh và UID vẫn hiện ở góc màn hình. Yuu 1.2.3 đã thay đổi cách tra cứu và sửa lỗi đổi UID trên gói cũ. Đã kiểm tra tệp, chưa xác nhận kết quả trong game thật.
+**PC 1.2.4** có thể cài thẳng hoặc cập nhật gói cũ. [Tải bản Windows](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/tag/v1.2.4). UID trong khi chơi có thể vẫn hiện, kể cả khi đã chọn Ẩn mẫu UID.
 
 ## Android 8 trở lên · Silver Palace Global 1.0.1.5
 
@@ -15,43 +15,30 @@ Chọn **English** trong game, tải đủ tài nguyên rồi thoát hẳn. Vớ
 
 <img src="giao-dien-android.png" alt="Yuu Android 1.2.3 trên Android 15 mô phỏng" width="310">
 
-## Windows 10/11 x64 · Silver Palace 1.0.1.5
+## Windows 10/11 x64 · Silver Palace Global 1.0.1.5
 
-Chọn một trong hai tệp EXE.
+**[Tải Yuu 1.2.4 chạy trực tiếp](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/download/v1.2.4/Yuu-Viet-Hoa-1.2.4.exe)** · [Tải bộ Setup có lối tắt](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/download/v1.2.4/Yuu-Viet-Hoa-Setup-1.2.4.exe) · [Bản phát hành](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/tag/v1.2.4)
 
-- [Chạy trực tiếp](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/download/v1.2.3/Yuu-Viet-Hoa-1.2.3.exe)
-- [Bộ cài có lối tắt](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/download/v1.2.3/Yuu-Viet-Hoa-Setup-1.2.3.exe)
+Chọn một trong hai tệp. **Người mới có thể cài thẳng 1.2.4.** Cả hai tệp đều có sẵn bộ dịch ngoại tuyến. Bộ Setup cài ứng dụng vào Windows. Để áp dụng tiếng Việt, hãy mở Yuu và thực hiện các bước sau.
 
-![Yuu 1.2.3 khi nhận diện gói 1.2.2 trong thư mục mô phỏng](cap-nhat-goi.png)
+1. Mở game, chọn **English** cho ngôn ngữ chữ, tải đủ tài nguyên rồi thoát hẳn.
+2. Mở Yuu. Kiểm tra đường dẫn tự tìm được. Nếu cần, bấm **Chọn Thư Mục** hoặc kéo thư mục game vào cửa sổ.
+3. Bấm **Cài Việt hoá** khi cài mới. Nếu đã có gói Yuu, bấm **Cập nhật gói**.
+4. Bấm **Kiểm Tra** rồi mở game với ngôn ngữ **English**. Nếu gặp lỗi, thoát game, bấm **In Log Lỗi** ngay sau khi kiểm tra để lưu báo cáo JSON rồi chọn **Gỡ Việt hoá** để khôi phục chữ gốc. Không đăng công khai ảnh có thông tin tài khoản.
 
-### Cách dùng
+![Kết quả Kiểm Tra trong môi trường mô phỏng có đủ 11 bảng tiếng Anh](kiem-tra-pc.png)
 
-Chọn **English** cho phần chữ rồi thoát game. Mở Yuu để tự tìm thư mục. Nếu chưa tìm thấy, kéo thư mục game vào cửa sổ hoặc bấm **Chọn Thư Mục**. Bấm **Kiểm Tra** để xem kết quả ngay trên giao diện. Chỉ khi bấm **In Log Lỗi**, Yuu mới lưu báo cáo JSON.
+### Câu mới và bản cập nhật game
 
-Nếu thấy **Cập nhật gói**, bấm để thay gói cũ và giữ lựa chọn Ẩn UID. Nếu muốn bật Ẩn UID khi gói cũ đang tắt, chỉ cần bật công tắc rồi xác nhận. Nếu chưa cài, chọn **Cài Việt hoá**. Bấm **Kiểm Tra** sau khi cài để xác nhận tệp trên máy.
+Vào **Cập nhật** ở thanh trên và bật **Tự cập nhật ứng dụng và bản dịch** nếu muốn Yuu kiểm tra lại gói đã cài khi mở ứng dụng và game đã đóng. Tuỳ chọn này cũng tự động tải và chạy bản mới của Yuu sau khi đối chiếu SHA-256 với GitHub. Nếu để tắt, bấm **Cập nhật gói** sau mỗi lần cập nhật game.
 
-**Ẩn UID** thay trực tiếp hai mẫu chứa số, hai nhãn UID và một mẫu Online ID trong gói chữ. Bật trước khi bấm **Cài Việt hoá** hoặc đổi công tắc khi đã cài gói tương thích. Đóng game trước khi đổi. Tắt để khôi phục. Tính năng này không che màn hình.
+Yuu so cả mã lẫn văn bản tiếng Anh, ưu tiên bản đã có và dùng bộ dịch ngoại tuyến cho câu mới đọc được. Tin nhắn, thư, kỹ năng, phụ đề và sự kiện được xử lý khi nằm trong bảng chữ hỗ trợ. Các tên riêng đã nhận diện được giữ nguyên. Dịch máy có thể sai ngữ cảnh. Những phần không xác minh được sẽ giữ nguyên tiếng Anh. Gói mã hoá mới, nội dung từ máy chủ, chữ trong ảnh hay phim có thể nằm ngoài phạm vi này.
 
-**Cập nhật** nằm trên thanh trên cùng. Yuu kiểm tra GitHub mỗi lần mở, chỉ tự cài khi bạn bật tuỳ chọn này. Trước khi chạy bản mới, Yuu đối chiếu dung lượng và SHA-256 với GitHub.
+### Kết quả kiểm tra 1.2.4
 
-### Giới hạn
+- Cài từ đầu và cập nhật từ gói 1.2.3 cho cùng kết quả theo từng chế độ UID trên bộ tệp thử. [Bộ Setup đã được kiểm tra trên Windows](https://github.com/xkihuh/Yuu-Viet-Hoa/actions/runs/49241042740).
+- Đã đọc lại 64.775 mục trong 15 bảng, giữ nguyên mã và thứ tự. 11 bảng chương có 26.074 mục có chữ, trong đó 25.990 mục đã thay đổi. Bao gồm lời thoại, lựa chọn, tên và mô tả. Câu 1550594001 có trong bảng mở đầu. Không gộp lời thoại vào bảng chung.
+- **11/11** là số bảng chương đối chiếu được với tài nguyên tham chiếu. Dữ liệu chữ 1.0.0.20 đến từ bộ cài Global 1.0.1.0. Gói tiếng Anh mã hoá phải khớp SHA-256. Yuu bỏ qua chương không khớp. Chưa kiểm tra trực tiếp trong game 1.0.1.5.
+- **Ẩn mẫu UID** chỉnh sáu trường chữ khi dùng đủ bảng. Chữ UID và số ở góc màn hình vẫn có thể hiện. Kiểm tra kỹ trước khi chia sẻ ảnh. Đây là bản mod không chính thức và có rủi ro với tài khoản. Các tệp EXE chưa ký số.
 
-- Đã kiểm tra bộ cài và khởi động ứng dụng trên Windows qua GitHub Actions. Đã kiểm tra thao tác với PAK mô phỏng trong Wine. Chưa xác minh HUD trong game thật. UID được game vẽ riêng vẫn có thể hiện. Kiểm tra màn hình và ảnh chụp trước khi chia sẻ.
-- Khi không đọc được các chỉ mục PAK do mã hoá, Yuu hỏi trước khi dùng gói 1.0.0.17. Gói có thể thiếu chữ, sai nội dung hoặc không được game nạp. Nếu gặp lỗi, đóng game và bấm **Gỡ Việt hoá**.
-- EXE chưa ký số. Yuu là ứng dụng cộng đồng. Dùng mod có thể khiến tài khoản bị khoá, kể cả khi đã ẩn UID.
-
-### Thư mục và quyền ghi
-
-Bộ cài ưu tiên thư mục đã cài trước đó, sau đó là `D:\Sliver VietHoa` hoặc thư mục ứng dụng người dùng khi không có ổ D. Nếu Windows chặn thao tác với gói đi kèm trong thư mục mặc định dưới `C:\Program Files\SilverPalaceLauncherGlobal`, Yuu có thể hỏi quyền qua UAC. Chỉ cấp quyền khi bạn tin cậy EXE.
-
-Bấm **In Log Lỗi** ngay sau thao tác cần hỗ trợ. Tệp JSON được lưu cạnh ứng dụng, nếu không ghi được sẽ thử Desktop rồi thư mục dữ liệu Yuu. Xem vị trí ở cuối cửa sổ.
-
-### Bản dịch
-
-Yuu giữ các hiệu đính điều khiển, 105 mô tả kỹ năng và tên nhân vật đã nhận diện của bản PC 1.1.3. Với bảng đọc được, Yuu chỉ đổi các mục khớp cả mã và câu tiếng Anh. Gói có sẵn dựa trên dữ liệu 1.0.0.17 gồm 47.162 mục, trong đó 46.025 mục khác tiếng Anh. Ba bảng theo chương gồm 17.754 mục Mở đầu, Chương 1 và các phần phụ. Đây là số mục tham chiếu, có cả tên và ký hiệu. Bản dịch chưa bao gồm toàn bộ cốt truyện.
-
-Để hỗ trợ trường hợp game tra cứu theo mã chung, Yuu bổ sung các mã truyện vào cả c_en.data và c_scenario_en.data. Mục đã tồn tại trong bảng đích được giữ nguyên. Cấu trúc bảng chương được dựng theo dữ liệu tham chiếu. Game có thể lấy phụ đề từ nguồn khác. Nếu vẫn còn tiếng Anh, kiểm tra bản gói đang cài, gửi báo cáo bằng **In Log Lỗi** cùng tên nhiệm vụ và câu thoại. Hãy che UID trước khi gửi ảnh.
-
-Dữ liệu tham chiếu từ SilverPalaceTools Việt hóa 0.2.1 và 1.0.0.17-vi.3. Nhấn **F1** trong ứng dụng để xem hướng dẫn và giấy phép.
-
-[Mã SHA-256](downloads/SHA256SUMS-1.2.3.txt) · [Hướng dẫn đầy đủ](Yuu-Huong-Dan.txt) · [Nguồn và giấy phép](Yuu-Giay-Phep.txt)
+[Mã SHA-256](downloads/SHA256SUMS-1.2.4.txt) · [Hướng dẫn đầy đủ](Yuu-Huong-Dan.txt) · [Nguồn và giấy phép](Yuu-Giay-Phep.txt)
