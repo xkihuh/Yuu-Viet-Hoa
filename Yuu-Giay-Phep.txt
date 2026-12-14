@@ -1,6 +1,6 @@
-﻿Yuu Việt Hoá • 1.2.0
-Silver Palace 1.0.1.1
-Reference language data adapted from the user-supplied SilverPalaceTools Việt hóa 0.2.1. Rights remain with their owners. Unofficial tool. Artwork redrawn from the user-provided reference.
+﻿Yuu Việt Hoá • 1.2.2
+Silver Palace 1.0.1.5
+Reference language data adapted from the user-supplied SilverPalaceTools Việt hóa 0.2.1 and 1.0.0.17-vi.3. Rights remain with their owners. Unofficial tool. Artwork redrawn from the user-provided reference.
 Portions of this software are copyright The FreeType Project (www.freetype.org). All rights reserved.
 
 

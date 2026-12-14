@@ -1,8 +1,8 @@
-﻿YUU VIỆT HOÁ 1.2.0   •   SILVER PALACE 1.0.1.1
+﻿YUU VIỆT HOÁ 1.2.2   •   SILVER PALACE 1.0.1.5
 Windows 10/11 x64
 
 CÀI VÀ GỠ
-1. Chọn một tệp. Yuu-Viet-Hoa-1.2.0.exe chạy trực tiếp. Yuu-Viet-Hoa-Setup-1.2.0.exe tạo lối tắt, ưu tiên thư mục đã cài, sau đó là D:\Sliver VietHoa hoặc thư mục ứng dụng của bạn trên Windows.
+1. Chọn một tệp. Yuu-Viet-Hoa-1.2.2.exe chạy trực tiếp. Yuu-Viet-Hoa-Setup-1.2.2.exe tạo lối tắt, ưu tiên thư mục đã cài, sau đó là D:\Sliver VietHoa hoặc thư mục ứng dụng của bạn trên Windows.
 2. Đặt ngôn ngữ chữ trong game thành English rồi thoát hẳn. Mở Yuu để tự tìm game. Nếu cần, dùng Chọn Thư Mục hoặc kéo thư mục Silver Palace, SilverPalaceLauncherGlobal hay tệp chạy game vào cửa sổ. Yuu ghi nhớ đường dẫn hợp lệ.
 3. Bấm Kiểm Tra (F5) để xem kết quả ngay trong cửa sổ. Để thay gói cũ, chọn Gỡ Việt hoá rồi Cài Việt hoá. Nếu Windows hỏi quyền, chỉ đồng ý khi tin cậy đúng tệp vừa chạy. Bạn không cần mở toàn bộ Yuu bằng quyền quản trị.
 4. Bấm Cài Việt hoá. Khi mọi chỉ mục PAK đều mã hoá, Yuu hỏi có dùng gói 1.0.0.17 hay không. Chọn Không để huỷ nếu bạn muốn chờ bản đối chiếu được với game.
@@ -22,7 +22,7 @@ Yuu thêm một tệp SilverPalace\Content\Paks\pakchunk9999-YuuVietHoa-WindowsC
 
 PHẠM VI BẢN DỊCH
 • Với bảng đọc được, Yuu dịch khi khớp cả mã và câu tiếng Anh. Câu mới hoặc đã sửa sẽ giữ tiếng Anh. Những tên nhân vật đã nhận diện giữ theo nguyên bản. Gói chưa bao gồm toàn bộ cốt truyện.
-• Yuu hỗ trợ c_en.data, c_startup_en.data và c_scenario_en.data ở dạng rời hoặc PAK Unreal 8–11 đọc được, dữ liệu không nén, Zlib hoặc Gzip. Không hỗ trợ đọc bảng mã hoá, IoStore hay Oodle.
-• Gói đi kèm dựa trên bảng 1.0.0.17 gồm 29.408 mục, đã đổi 28.342 mục. Có thể thiếu hoặc sai chữ và game có thể không nạp được gói này. Đã kiểm tra thao tác tệp với dữ liệu mô phỏng. Chưa xác minh trong game 1.0.1.1 thật.
+• Yuu hỗ trợ c_en.data, c_startup_en.data c_scenario_en.data và c_scenario_chapter000/001/800_en.data ở dạng rời hoặc PAK Unreal 8–11 đọc được, dữ liệu không nén, Zlib hoặc Gzip. Không hỗ trợ đọc bảng mã hoá, IoStore hay Oodle.
+• Gói đi kèm dựa trên bảng 1.0.0.17 gồm 47.162 mục, đã đổi 46.008 mục. Ba bảng cốt truyện gồm 17.754 mục (Mở đầu, Chương 1 và các phần phụ). Cấu trúc bảng được dựng lại từ dữ liệu tham chiếu. Khi đọc được bảng giao diện nhưng thiếu bảng chương, Yuu bổ sung bảng chương còn thiếu từ gói này. Có thể thiếu hoặc sai chữ và game có thể không nạp được gói này. Đã kiểm tra thao tác tệp với dữ liệu mô phỏng. Chưa xác minh trong game 1.0.1.5 thật.
 • Mod cộng đồng có thể vi phạm điều khoản và khiến tài khoản bị khoá. Chỉ dùng khi được phép. Các EXE chưa ký số.
-• Dữ liệu tham chiếu từ SilverPalaceTools Việt hóa 0.2.1 có hiệu đính. Hình mặc định vẽ lại theo ảnh tham khảo. Nhấn F1 để xem hướng dẫn và giấy phép.
+• Dữ liệu tham chiếu từ SilverPalaceTools Việt hóa 0.2.1 và 1.0.0.17-vi.3 có hiệu đính. Hình mặc định vẽ lại theo ảnh tham khảo. Nhấn F1 để xem hướng dẫn và giấy phép.
