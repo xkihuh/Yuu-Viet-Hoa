@@ -1,0 +1,2 @@
+f1f23cbf270af66ac7a00e91f2863030fedb068af7dd5a80853c134a0ce7d8ca  Yuu-Viet-Hoa-1.2.5.exe
+176ee57ecb7f1693fca6eaa5b974a25f3260a0b51d2c741197c06eae60e9e436  Yuu-Viet-Hoa-Setup-1.2.5.exe

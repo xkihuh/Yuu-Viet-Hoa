@@ -1,4 +1,4 @@
-﻿YUU VIỆT HOÁ 1.2.4   •   SILVER PALACE GLOBAL   •   WINDOWS X64
+﻿YUU VIỆT HOÁ 1.2.5   •   SILVER PALACE GLOBAL   •   WINDOWS X64
 
 CÀI LẦN ĐẦU
 1. Chọn một tệp. Bản EXE chạy trực tiếp và bộ Setup đều kèm bản dịch và mô hình ngoại tuyến. Bạn không cần cài bản cũ, Python, phần mềm dịch hay sao chép PAK.
@@ -20,6 +20,7 @@ NỘI DUNG VÀ CÁCH KIỂM TRA
 QUYỀN RIÊNG TƯ VÀ LOG
 • Ẩn mẫu UID thay sáu mẫu văn bản trong gói đầy đủ. Chữ và số do game vẽ riêng có thể vẫn hiện ở góc màn hình. Kiểm tra trước khi chia sẻ ảnh. Tính năng này không ngăn khoá tài khoản.
 • Kiểm Tra hiển thị trên màn hình. Chỉ In Log Lỗi mới lưu báo cáo JSON cạnh EXE, trên Desktop hoặc trong thư mục dữ liệu của Yuu. Yuu không tự gửi báo cáo. GameLoadVerified luôn là false vì app chỉ xác minh tệp trên đĩa.
+• Từ 1.2.5, cả bản cài và bản chạy trực tiếp đều tải tệp ứng dụng, thay tại chỗ và mở lại Yuu. Không chạy lại Setup. Lối tắt và thư mục game được giữ nguyên. Khi không thể khởi động bản mới, Yuu thử khôi phục tệp cũ.
 • Cập nhật ứng dụng lấy EXE từ https://github.com/xkihuh/Yuu-Viet-Hoa/releases và đối chiếu kích thước cùng SHA-256 của GitHub. Tự động cài bản mới mặc định tắt. Khi bật, Yuu có thể tải và chạy bản mới khi mở ứng dụng, không hỏi lại.
 • EXE chưa ký số. Mod không chính thức có thể vi phạm điều khoản và khiến tài khoản bị khoá. Chỉ dùng khi được phép. Chưa kiểm chứng hiển thị trong game thật.
 
