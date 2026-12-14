@@ -1,0 +1,33 @@
+name: Attach verified Android 1.2.3 APK
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/android-1-2-3.yml
+permissions:
+  contents: write
+jobs:
+  upload:
+    if: github.repository == 'xkihuh/Yuu-Viet-Hoa' && github.event.before == '01585d706a3c7fc74b07f808918c036dde9f7c1c'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check the pinned APK
+        shell: bash
+        run: |
+          set -euo pipefail
+          base="https://raw.githubusercontent.com/xkihuh/Yuu-Viet-Hoa/01585d706a3c7fc74b07f808918c036dde9f7c1c/downloads"
+          for file in Yuu-Viet-Hoa-Android-1.2.3.apk; do
+            curl -fsSL --retry 3 "$base/$file" -o "$file"
+          done
+          sha256sum --check - <<'SUMS'
+          716c8a1b079b999c4dd4f9d8d2d0cedba9408a6077eaa86b3077337533dd4745  Yuu-Viet-Hoa-Android-1.2.3.apk
+          SUMS
+      - name: Attach the APK to the Android draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(gh api repos/xkihuh/Yuu-Viet-Hoa/releases/481043191 --jq '[.tag_name,.draft] | @tsv')" = $'android-v1.2.3\ttrue'
+          gh release upload android-v1.2.3 Yuu-Viet-Hoa-Android-1.2.3.apk --repo xkihuh/Yuu-Viet-Hoa
