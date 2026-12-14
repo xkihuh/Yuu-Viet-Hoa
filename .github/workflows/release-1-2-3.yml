@@ -1,0 +1,51 @@
+name: Attach verified 1.2.3 executables
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/release-1-2-3.yml
+permissions:
+  contents: write
+jobs:
+  upload:
+    if: github.repository == 'xkihuh/Yuu-Viet-Hoa' && github.event.before == '036dbcd89b1d1c125caf84f3684f18d4d9ba0873'
+    runs-on: windows-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check the two pinned downloads
+        shell: bash
+        run: |
+          set -euo pipefail
+          base="https://raw.githubusercontent.com/xkihuh/Yuu-Viet-Hoa/036dbcd89b1d1c125caf84f3684f18d4d9ba0873/downloads"
+          for file in Yuu-Viet-Hoa-1.2.3.exe Yuu-Viet-Hoa-Setup-1.2.3.exe; do
+            curl -fsSL --retry 3 "$base/$file" -o "$file"
+          done
+          sha256sum --check - <<'SUMS'
+          2b54b44c4f7ab09ddbc2c26a5036ba0c79c2e17c941c8aecd611dc5e1f48fdb4  Yuu-Viet-Hoa-1.2.3.exe
+          7ffdbbd57a4c2967e3c1a8799a4163acbe6996b077ec147f9c43a9ac6ba5b2be  Yuu-Viet-Hoa-Setup-1.2.3.exe
+          SUMS
+      - name: Install on Windows and compare the installed executable
+        shell: pwsh
+        run: |
+          $target = Join-Path $env:RUNNER_TEMP 'Yuu120'
+          $proc = Start-Process -FilePath '.\Yuu-Viet-Hoa-Setup-1.2.3.exe' -ArgumentList '/S',"/D=$target" -Wait -PassThru
+          if ($proc.ExitCode -ne 0) { throw "Installer failed ($($proc.ExitCode))" }
+          $app = Join-Path $target 'Yuu Việt Hoá.exe'
+          if ((Get-FileHash -LiteralPath $app).Hash -ne (Get-FileHash -LiteralPath '.\Yuu-Viet-Hoa-1.2.3.exe').Hash) { throw 'Installed binary mismatch' }
+          $exe = Start-Process -FilePath $app -PassThru
+          try {
+            if (!$exe.WaitForInputIdle(30000)) { throw 'Application startup failed' }
+            Start-Sleep -Seconds 3
+            $exe.Refresh()
+            if ($exe.HasExited -or !$exe.Responding) { throw 'Application is not responding' }
+          } finally {
+            if (!$exe.HasExited) { $null = $exe.CloseMainWindow() }
+          }
+      - name: Attach both files to the 1.2.3 draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(gh api repos/xkihuh/Yuu-Viet-Hoa/releases/481041825 --jq '[.tag_name,.draft] | @tsv')" = $'v1.2.3\ttrue'
+          gh release upload v1.2.3 Yuu-Viet-Hoa-1.2.3.exe Yuu-Viet-Hoa-Setup-1.2.3.exe --repo xkihuh/Yuu-Viet-Hoa
