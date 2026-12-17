@@ -1,4 +1,4 @@
-﻿YUU VIỆT HOÁ 1.3.1   •   SILVER PALACE GLOBAL   •   WINDOWS X64
+﻿YUU VIỆT HOÁ 1.3.4   •   SILVER PALACE GLOBAL   •   WINDOWS X64
 
 CÀI LẦN ĐẦU
 1. Chọn một tệp. Bản EXE chạy trực tiếp và bộ Setup đều kèm bản dịch và mô hình ngoại tuyến. Bạn không cần cài bản cũ, Python, phần mềm dịch hay sao chép PAK.
@@ -8,11 +8,16 @@ CÀI LẦN ĐẦU
 5. Kiểm Tra lần nữa rồi mở game bằng launcher. Giữ English. Nếu chữ bị lỗi hoặc mất, thoát game và chọn Gỡ Việt hoá. Hãy gỡ bản dịch trước khi gỡ ứng dụng. Trình gỡ Setup chỉ gỡ Yuu.
 
 ĐÃ CÀI GÓI TRƯỚC
-Thoát hẳn game, bấm Cập nhật gói trong Yuu rồi Kiểm Tra. Lựa chọn mẫu chữ UID được giữ lại. Yuu không ghi đè tệp trùng tên không xác minh được. Nếu còn gói của phần mềm khác, hãy dùng đúng phần mềm đó để gỡ trước.
+Thoát hẳn game, bấm Cập nhật gói trong Yuu rồi Kiểm Tra. Lựa chọn mẫu chữ UID được giữ lại. Yuu không ghi đè tệp trùng tên không xác minh được. Bản 1.3.4 nhận diện thêm các gói Yuu 1.3.1, 1.3.3 và gói cũ chỉ có một số bảng đã xác minh.
+
+KHI GẶP XUNG ĐỘT
+• Kiểm Tra cho biết tệp đang cản cài đặt. Nếu nhận ra đúng gói cũ, hãy đóng game, bấm Tạm tắt gói và xác nhận. Yuu chỉ đổi tên gói YuuVietHoa hoặc ViMod có tên chuẩn ngay trong SilverPalace/Content/Paks, thêm đuôi .yuu-off- kèm SHA-256. Mỗi lần chỉ xử lý một tệp. Yuu không tự tắt hay xoá tệp chưa xác minh.
+• Nếu chỉ thấy Mở thư mục, bấm nút đó để xem vị trí. Hãy gỡ gói bằng công cụ đã cài gói đó hoặc chuyển riêng tệp mod mà bạn nhận ra ra ngoài thư mục game rồi bấm Kiểm Tra. Không di chuyển các gói gốc của game. Nếu không chắc, giữ nguyên và bấm In Log Lỗi.
+• Sau khi hết xung đột, chọn Cài Việt hoá hoặc Cập nhật gói. Để dùng lại gói trước, đóng game, bấm Gỡ Việt hoá nếu đang dùng Yuu, sau đó bấm Khôi phục gói. Chỉ khôi phục tệp bạn tin cậy và tương thích với phiên bản game. Yuu kiểm tra lại nội dung và từ chối ghi đè. Bản tạm tắt nằm cạnh tệp game, có thể bị launcher dọn khi sửa hoặc cập nhật game.
 
 NỘI DUNG VÀ CÁCH KIỂM TRA
 • Đích kiểm tra là game 1.0.1.11. Gói tham chiếu có 15 bảng, gồm giao diện, khởi động, cốt truyện, nhiệm vụ và 11 bảng chương có chữ. Thư, tin nhắn, kỹ năng, sự kiện và phụ đề được xử lý khi nằm trong các bảng này. Tên nhân vật, địa danh và những cách gọi riêng đã nhận diện được giữ theo tiếng Anh.
-• Bộ dữ liệu 1.0.1.11 gồm 64.884 mục, trong đó 60.056 mục khác văn bản gốc. Có 61.888 mục chứa nội dung và 2.996 ô trống hoặc None. Bản 1.0.1.11 có 1 mục mới và 14 mục thay đổi so với 1.0.1.5. Bốn bảng không có câu chữ được giữ nguyên. Yuu đối chiếu SHA-256 của tệp hoặc phần dữ liệu đóng gói, kể cả khi có nhiều bản EnglishText cùng tên.
+• Bộ dữ liệu 1.0.1.11 gồm 64.884 mục, trong đó 60.070 mục khác văn bản gốc. Có 61.888 mục chứa nội dung và 2.996 ô trống hoặc None. Bản 1.0.1.11 có 1 mục mới và 14 mục thay đổi so với 1.0.1.5. Bốn bảng không có câu chữ được giữ nguyên. Yuu đối chiếu SHA-256 của tệp hoặc phần dữ liệu đóng gói, kể cả khi có nhiều bản EnglishText cùng tên.
 • Nếu chỉ một số bảng khớp, Yuu báo Còn thiếu và giữ nguyên bảng chưa xác minh. Khi giao diện chính không khớp trên 1.0.1.11 nhưng có chương khớp, gói có thể chỉ gồm các chương đã xác minh, bảng khởi động, nhiệm vụ và cốt truyện chung. Nếu thấy Còn thiếu, chọn In Log Lỗi để đối chiếu. Nếu có dấu hiệu mất chữ, đóng game và chọn Gỡ Việt hoá.
 • Yuu ghi cùng bản dịch ở hai đường dẫn Client và Patch trong một tệp PAK, không cộng hai lần khi thống kê. Mục giữ nguyên có thể là tên riêng, ký hiệu hoặc câu chưa dịch.
 • Mở Chi tiết gói để xem tổng số mục, số mục khác bản gốc và số mục giữ nguyên của từng nhóm. Khi chưa đối chiếu, Yuu hiển thị gói đi kèm. Sau khi cài, bấm Kiểm Tra để xác nhận tệp trên máy. 26.074 là số mục chứa chữ trong 11 bảng chương. Các bảng này có 29.311 mục kể cả ô trống và dữ liệu điều khiển. Bốn bảng còn lại có 35.573 mục. Số mục khác bản gốc không tính thay đổi do tùy chọn UID.
@@ -22,9 +27,9 @@ NỘI DUNG VÀ CÁCH KIỂM TRA
 
 QUYỀN RIÊNG TƯ VÀ LOG
 • Ẩn mẫu UID thay sáu mẫu văn bản trong gói đầy đủ. Chữ và số do game vẽ riêng có thể vẫn hiện ở góc màn hình. Kiểm tra trước khi chia sẻ ảnh. Tính năng này không ngăn khoá tài khoản.
-• Kiểm Tra hiển thị trên màn hình. Chỉ In Log Lỗi mới lưu báo cáo JSON cạnh EXE, trên Desktop hoặc trong thư mục dữ liệu của Yuu. Yuu không tự gửi báo cáo. GameLoadVerified luôn là false vì app chỉ xác minh tệp trên đĩa. Mục LanguageFiles ghi tên chuẩn, phiên bản thư mục tài nguyên nếu có, số byte, SHA-256 và kết quả đối chiếu của từng PAK tiếng Anh. Báo cáo không chứa đường dẫn cá nhân.
+• Kiểm Tra hiển thị trên màn hình. Chỉ In Log Lỗi mới lưu báo cáo JSON cạnh EXE, trên Desktop hoặc trong thư mục dữ liệu của Yuu. Yuu không tự gửi báo cáo. GameLoadVerified luôn là false vì app chỉ xác minh tệp trên đĩa. Mục LanguageFiles ghi tên chuẩn, phiên bản thư mục tài nguyên nếu có, số byte, SHA-256 và kết quả đối chiếu của từng PAK tiếng Anh. Mục Conflicts và Backups ghi đường dẫn tương đối trong thư mục game và mã SHA-256 nếu đọc được. Hãy xem lại tên tệp trước khi chia sẻ log.
 • Từ 1.2.5, cả bản cài và bản chạy trực tiếp đều tải tệp ứng dụng, thay tại chỗ và mở lại Yuu. Không chạy lại Setup. Lối tắt và thư mục game được giữ nguyên. Khi không thể khởi động bản mới, Yuu thử khôi phục tệp cũ.
 • Cập nhật ứng dụng lấy EXE từ https://github.com/xkihuh/Yuu-Viet-Hoa/releases và đối chiếu kích thước cùng SHA-256 của GitHub. Tự động cài bản mới mặc định tắt. Khi bật, Yuu có thể tải và chạy bản mới khi mở ứng dụng, không hỏi lại.
 • EXE chưa ký số. Mod không chính thức có thể vi phạm điều khoản và khiến tài khoản bị khoá. Chỉ dùng khi được phép. Chưa kiểm chứng hiển thị trong game thật.
 
-Nguồn tham chiếu gồm SilverPalaceTools Việt hóa 0.2.1, 1.0.0.17-vi.3, 1.0.1.5-vi.4, 1.0.1.11-vi.5 và dữ liệu văn bản Global. Mô hình OPUS-MT Anh–Việt của Jörg Tiedemann và Santhosh Thottingal (EAMT 2020) qua Argos Translate 1.9, chuyển đổi cho bộ suy luận ngoại tuyến của Yuu. CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Nguồn tham chiếu gồm SilverPalaceTools Việt hóa 0.2.1, 1.0.0.17-vi.3, 1.0.1.5-vi.4, 1.0.1.11-vi.5 và dữ liệu văn bản Global, cùng bản hiệu đính từ Yuu 1.3.3. Mô hình OPUS-MT Anh–Việt của Jörg Tiedemann và Santhosh Thottingal (EAMT 2020) qua Argos Translate 1.9, chuyển đổi cho bộ suy luận ngoại tuyến của Yuu. CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
