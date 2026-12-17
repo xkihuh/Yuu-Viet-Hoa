@@ -1,8 +1,23 @@
-# Kết quả đối chiếu bản dịch PC 1.3.4
+# Kết quả đối chiếu bản dịch PC 1.3.5
 
-**Silver Palace Global 1.0.1.11** · [Tải bản PC](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/tag/v1.3.4) · [Nguồn tham chiếu SilverPalaceTools](https://assets.silverpalacetools.com/vi-tools/manifest.json)
+**Silver Palace Global 1.0.1.11** · [Tải bản PC](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/tag/v1.3.5) · [Nguồn tham chiếu SilverPalaceTools](https://assets.silverpalacetools.com/vi-tools/manifest.json)
 
 Bộ nguồn 1.0.1.11-vi.5 có 19 bảng tiếng Anh. Yuu đã kiểm tra SHA-256 của từng tệp so với danh mục nguồn, đọc từng mã và giữ thứ tự. Bản 1.0.1.11 bổ sung 1 mục và thay đổi 14 mục ở bảng chính so với 1.0.1.5. Mười tám tệp còn lại giống bản trước.
+
+## Bản sửa 1.3.5
+
+Gói dịch giữ nguyên từ 1.3.4. Bản sửa này thay đổi cách Yuu nhận diện dữ liệu đã mã hoá khi quét PAK và cách báo lỗi nếu không thể kiểm tra tài nguyên.
+
+| Tình huống trên bộ thử | Kết quả |
+|---|---|
+| 7 PAK mã hoá chỉ mục, 2 PAK có bảng mã hoá, 1 PAK không có bảng tiếng Anh | Bản 1.3.4 dừng ở bước đọc game. Bản 1.3.5 chuyển sang đối chiếu tài nguyên. |
+| Có đủ gói tiếng Anh tham chiếu | Xác minh 15 bảng gồm 11 bảng chương. Kiểm tra không tự ghi bản dịch. |
+| Không tìm thấy EnglishText hoặc không có tài nguyên phù hợp | Dừng trước khi ghi tệp, không báo nhầm số mục đã cài. |
+| Chỉ mục sai mã kiểm tra, cờ mã hoá mâu thuẫn hoặc tệp bị cắt ngắn | Dừng trước khi cài gói đi kèm. |
+| Tệp game thay đổi giữa lúc kiểm tra và ghi gói | Huỷ thao tác ghi. |
+| Cài và gỡ trên thư mục mô phỏng | Đối chiếu SHA-256 của 10 tệp ban đầu, không có thay đổi. |
+
+Trong báo cáo JSON, `EncryptedIndexes` và `EncryptedTablePackages` đếm số tệp PAK chính theo hai loại mã hoá. `UnreadablePackages` đếm các PAK chính còn lỗi đọc khi quét. `LanguageFiles` liệt kê tài nguyên tiếng Anh đã đối chiếu. `BundleEntries` và `TableCounts` cho biết số mục thuộc gói được chọn khi quá trình đối chiếu thành công. `bundle_available` nghĩa là có gói phù hợp để cài. `installed_file_verified` xác nhận tệp trên ổ đĩa. Vẫn cần mở game để xác nhận hiển thị.
 
 ## Kết quả theo bảng
 
@@ -46,9 +61,9 @@ Trong **1.818 mục có nội dung giữ nguyên**, 929 mục không còn chữ 
 
 - Gói tiếng Việt và gói chỉnh mẫu UID đều giải nén được. Cả hai bản sao của mỗi bảng trùng nhau. So từng mã trong 64.884 mục với nguồn không thấy mất mã, đổi thứ tự hay thay nội dung có chữ thành rỗng.
 - Đối chiếu biến số, biến tên người chơi và các thẻ định dạng. Thẻ xưng hô theo giới tính được xử lý riêng. Mã hội thoại 1550594001 có nội dung tiếng Việt.
-- Đã thử cài mới, nâng cấp từ các gói trước, kiểm tra tài nguyên không khớp và gỡ gói trên thư mục mô phỏng. [Kiểm tra bộ cài trên Windows](https://github.com/xkihuh/Yuu-Viet-Hoa/actions/runs/50077814407).
+- Đã thử cài mới, nâng cấp từ các gói trước, kiểm tra tài nguyên không khớp và gỡ gói trên thư mục mô phỏng. [Kiểm tra bộ cài trên Windows](https://github.com/xkihuh/Yuu-Viet-Hoa/actions/runs/50134229156).
 - Dữ liệu kiểm thử ở đây gồm bảng văn bản tham chiếu và tệp mô phỏng. Chưa kiểm chứng thứ tự nạp PAK hoặc câu thoại trong phiên chơi thật. Chữ trong ảnh, video, dữ liệu gửi từ máy chủ hoặc gói chưa đọc được có thể không nằm trong các bảng này.
-- Với một tệp mô phỏng chưa xác minh, đã thử huỷ xác nhận, tạm tắt, cài Yuu, kiểm tra, gỡ Yuu và khôi phục tệp. Kết quả khớp từng byte với tệp ban đầu. [Kiểm tra cập nhật tại chỗ từ ứng dụng 1.3.1 trên Windows](https://github.com/xkihuh/Yuu-Viet-Hoa/actions/runs/50078056623).
+- Với một tệp mô phỏng chưa xác minh, đã thử huỷ xác nhận, tạm tắt, cài Yuu, kiểm tra, gỡ Yuu và khôi phục tệp. Kết quả khớp từng byte với tệp ban đầu. [Kiểm tra cập nhật tại chỗ từ ứng dụng 1.3.4 trên Windows](https://github.com/xkihuh/Yuu-Viet-Hoa/actions/runs/50134539106).
 
 ## Đối chiếu trên máy của bạn
 
