@@ -1,0 +1,2 @@
+b0dfb300f890ec225ce278e2e75462debd22549d3fc96ea816d679be298bbadc  Yuu-Viet-Hoa-1.3.6.exe
+598f690d6bf801e00015323beeb0633958f6560e8ab76f74af8ac5e4a85481b8  Yuu-Viet-Hoa-Setup-1.3.6.exe

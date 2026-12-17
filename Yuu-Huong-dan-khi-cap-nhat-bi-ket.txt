@@ -1,0 +1,13 @@
+﻿YUU VIỆT HOÁ PC  •  HƯỚNG DẪN KHI CẬP NHẬT BỊ KẸT
+
+Nếu Yuu hiển thị “Windows đang giữ tệp” và nhắc đến .yuu-previous, hãy kiểm tra bản dự phòng trước. Yuu có thể dừng ngay cả khi bản dự phòng chỉ nằm trong thư mục và không bị chương trình khác khoá.
+
+1. Khi Yuu còn mở, nhấn Ctrl + Shift + Esc để mở Trình quản lý tác vụ. Nhấp chuột phải vào đúng ứng dụng Yuu đang chạy rồi chọn Open file location (Mở vị trí tệp). Ghi nhớ tên EXE được chọn. Mỗi máy có thể dùng thư mục khác nhau.
+2. Giữ cửa sổ thư mục đó, đóng mọi cửa sổ Yuu. Trong File Explorer, bật hiển thị đuôi tệp ở View → Show → File name extensions.
+3. Nếu tệp EXE chính vẫn còn và có đúng một tệp cùng tên kèm đuôi .yuu-previous, hãy thêm .giu-lai vào cuối tên tệp dự phòng. Ví dụ, Yuu Việt Hoá.exe.yuu-previous thành Yuu Việt Hoá.exe.yuu-previous.giu-lai. Giữ nguyên tệp EXE chính và không ghi đè bản dự phòng khác.
+4. Mở lại đúng tệp EXE và chọn Cập nhật. Nếu không đổi tên được, khởi động lại Windows rồi thử khi chưa mở Yuu.
+5. Nếu thiếu EXE chính, không thấy đúng tệp dự phòng hoặc cập nhật vẫn thất bại, hãy giữ nguyên các tệp và tải EXE chạy trực tiếp từ trang phát hành chính thức của Yuu. Kiểm tra số phiên bản ở thanh trên khi mở.
+
+https://github.com/xkihuh/Yuu-Viet-Hoa/releases/latest
+
+Việc cập nhật Yuu không yêu cầu xoá PAK của game hay gỡ bản dịch. Nếu cập nhật bình thường, bạn không cần đổi tên tệp nào.
