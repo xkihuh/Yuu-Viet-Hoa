@@ -1,4 +1,4 @@
-﻿YUU VIỆT HOÁ 1.3.4   •   SILVER PALACE GLOBAL   •   WINDOWS X64
+﻿YUU VIỆT HOÁ 1.3.5   •   SILVER PALACE GLOBAL   •   WINDOWS X64
 
 CÀI LẦN ĐẦU
 1. Chọn một tệp. Bản EXE chạy trực tiếp và bộ Setup đều kèm bản dịch và mô hình ngoại tuyến. Bạn không cần cài bản cũ, Python, phần mềm dịch hay sao chép PAK.
@@ -8,12 +8,17 @@ CÀI LẦN ĐẦU
 5. Kiểm Tra lần nữa rồi mở game bằng launcher. Giữ English. Nếu chữ bị lỗi hoặc mất, thoát game và chọn Gỡ Việt hoá. Hãy gỡ bản dịch trước khi gỡ ứng dụng. Trình gỡ Setup chỉ gỡ Yuu.
 
 ĐÃ CÀI GÓI TRƯỚC
-Thoát hẳn game, bấm Cập nhật gói trong Yuu rồi Kiểm Tra. Lựa chọn mẫu chữ UID được giữ lại. Yuu không ghi đè tệp trùng tên không xác minh được. Bản 1.3.4 nhận diện thêm các gói Yuu 1.3.1, 1.3.3 và gói cũ chỉ có một số bảng đã xác minh.
+Thoát hẳn game, bấm Cập nhật gói trong Yuu rồi Kiểm Tra. Lựa chọn mẫu chữ UID được giữ lại. Yuu không ghi đè tệp trùng tên không xác minh được. Bản 1.3.5 nhận diện thêm các gói Yuu 1.3.1, 1.3.3 và gói cũ chỉ có một số bảng đã xác minh.
 
 KHI GẶP XUNG ĐỘT
 • Kiểm Tra cho biết tệp đang cản cài đặt. Nếu nhận ra đúng gói cũ, hãy đóng game, bấm Tạm tắt gói và xác nhận. Yuu chỉ đổi tên gói YuuVietHoa hoặc ViMod có tên chuẩn ngay trong SilverPalace/Content/Paks, thêm đuôi .yuu-off- kèm SHA-256. Mỗi lần chỉ xử lý một tệp. Yuu không tự tắt hay xoá tệp chưa xác minh.
 • Nếu chỉ thấy Mở thư mục, bấm nút đó để xem vị trí. Hãy gỡ gói bằng công cụ đã cài gói đó hoặc chuyển riêng tệp mod mà bạn nhận ra ra ngoài thư mục game rồi bấm Kiểm Tra. Không di chuyển các gói gốc của game. Nếu không chắc, giữ nguyên và bấm In Log Lỗi.
 • Sau khi hết xung đột, chọn Cài Việt hoá hoặc Cập nhật gói. Để dùng lại gói trước, đóng game, bấm Gỡ Việt hoá nếu đang dùng Yuu, sau đó bấm Khôi phục gói. Chỉ khôi phục tệp bạn tin cậy và tương thích với phiên bản game. Yuu kiểm tra lại nội dung và từ chối ghi đè. Bản tạm tắt nằm cạnh tệp game, có thể bị launcher dọn khi sửa hoặc cập nhật game.
+
+KHI YUU BÁO KHÔNG ĐỌC ĐƯỢC BẢNG TIẾNG ANH
+• Từ bản 1.3.5, nếu chỉ mục hoặc bảng trong PAK đã mã hoá, Yuu tiếp tục đối chiếu gói tiếng Anh trong phiên bản hỗ trợ. Yuu không giải mã tệp game. Chỉ mục hoặc bảng được đánh dấu mã hoá chưa đủ để xác nhận bản dịch tương thích.
+• Đặt ngôn ngữ chữ trong game thành English, tải xong tài nguyên, thoát hẳn game rồi bấm Kiểm Tra. Nếu gói khớp, chọn Cài Việt hoá. Nếu đã cài và Yuu báo cần cập nhật, chọn Cập nhật gói. Không cần xoá hoặc đổi tên các tệp PAK của game.
+• Nếu vẫn thiếu EnglishText, hãy kiểm tra tài nguyên trong launcher rồi thử lại. Nếu vẫn gặp lỗi, bấm In Log Lỗi. Trong báo cáo, EncryptedIndexes đếm tệp có chỉ mục mã hoá, EncryptedTablePackages đếm tệp có bảng mã hoá sau khi đọc được chỉ mục. UnreadablePackages đếm các tệp còn lỗi khi quét PAK chính. Xem LanguageFiles và TableCounts để biết tài nguyên đã đối chiếu và số mục thực tế.
 
 NỘI DUNG VÀ CÁCH KIỂM TRA
 • Đích kiểm tra là game 1.0.1.11. Gói tham chiếu có 15 bảng, gồm giao diện, khởi động, cốt truyện, nhiệm vụ và 11 bảng chương có chữ. Thư, tin nhắn, kỹ năng, sự kiện và phụ đề được xử lý khi nằm trong các bảng này. Tên nhân vật, địa danh và những cách gọi riêng đã nhận diện được giữ theo tiếng Anh.
