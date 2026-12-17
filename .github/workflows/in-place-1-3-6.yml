@@ -1,0 +1,49 @@
+name: Verify in-app update from 1.3.5 to 1.3.6
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/in-place-1-3-6.yml]
+permissions:
+  contents: read
+jobs:
+  in-place:
+    if: github.repository == 'xkihuh/Yuu-Viet-Hoa' && github.event.before == 'a715c0b8497e6c3c283bf57c65015f530640b300'
+    runs-on: windows-latest
+    timeout-minutes: 5
+    steps:
+      - name: Install 1.3.5, enable its updater, verify the new app in the same folder
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $expected = '092138bc1c9e72985ec8f90728f807e2078bc327d56a766b89d643955671d12d'
+          $url = 'https://github.com/xkihuh/Yuu-Viet-Hoa/releases/download/v1.3.5/Yuu-Viet-Hoa-Setup-1.3.5.exe'
+          curl.exe -fLsS --retry 3 $url -o previous.exe
+          if ((Get-FileHash .\previous.exe).Hash -ne '6281b313c9b761f279301de4114dcd0e0c2f723c46420cdedb8e2023232a8313') { throw 'Unexpected installer hash' }
+          $target = Join-Path $env:RUNNER_TEMP 'Yuu In Place'
+          $proc = Start-Process -FilePath '.\previous.exe' -ArgumentList '/S',"/D=$target" -Wait -PassThru
+          $key = 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\YuuVietHoa110'
+          $app = Join-Path $target 'Yuu Việt Hoá.exe'
+          if ($proc.ExitCode -ne 0 -or (Get-ItemProperty $key).DisplayVersion -ne '1.3.5') { throw 'Unexpected initial installation' }
+          if ((Get-FileHash -LiteralPath $app).Hash -ne 'ac66bf0577e5d3f891b9381a21deda2e10ab2ad5f8f0e38e265e3cc63401ecb9') { throw 'Initial binary mismatch' }
+          $uninstaller = Join-Path $target 'Go-Yuu.exe'
+          $original = (Get-FileHash -LiteralPath $uninstaller).Hash
+          $dataDir = Join-Path $env:LOCALAPPDATA 'YuuVietHoa'
+          $null = New-Item -ItemType Directory -Force -Path $dataDir
+          $mode = Join-Path $dataDir 'update-mode.txt'
+          [System.IO.File]::WriteAllText($mode, 'auto')
+          $first = Start-Process -FilePath $app -PassThru
+          if (!$first.WaitForExit(135000)) { throw '1.3.5 did not finish its automatic update' }
+          Start-Sleep -Seconds 5
+          $info = Get-ItemProperty $key
+          if ($info.DisplayVersion -ne '1.3.6' -or $info.InstallLocation -ne $target) { throw 'Upgrade registration mismatch' }
+          if ((Get-FileHash -LiteralPath $app).Hash -ne $expected) { throw 'Latest EXE was not installed' }
+          if ((Get-FileHash -LiteralPath $uninstaller).Hash -ne $original) { throw 'Uninstaller was replaced' }
+          if ((Get-Content -LiteralPath $mode -Raw) -ne 'auto') { throw 'Update preference was lost' }
+          if (Test-Path "$app.yuu-previous") { throw 'Backup was not released' }
+          if (@(Get-ChildItem -Force -LiteralPath $target -Filter '*.exe').Count -ne 2) { throw 'Duplicate app' }
+          if (@(Get-ChildItem -Force -LiteralPath $target -Filter '*.partial').Count -ne 0) { throw 'Unfinished download' }
+          if (Test-Path (Join-Path $dataDir 'updates')) { throw 'Legacy setup location created' }
+          $active = @(Get-Process -Name 'Yuu Việt Hoá' -ErrorAction SilentlyContinue | Where-Object { $_.Path -eq $app })
+          if ($active.Count -ne 1 -or !$active[0].Responding -or $active[0].Id -eq $first.Id) { throw 'Expected exactly one new responsive app' }
+          $null = $active[0].CloseMainWindow()
+          Write-Host '1.3.6 running at the old path with the same uninstaller and one application.'
