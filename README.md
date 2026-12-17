@@ -2,7 +2,7 @@
 
 Ứng dụng cài và gỡ bản Việt hoá giao diện và lời thoại Silver Palace cho Android và Windows x64. Bạn có thể cài và gỡ gói ngoại tuyến. Cả hai bản kiểm tra cập nhật qua GitHub khi mở.
 
-**[PC 1.3.1 cho Silver Palace Global 1.0.1.11](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/tag/v1.3.1)** · [Tải EXE chạy trực tiếp](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/download/v1.3.1/Yuu-Viet-Hoa-1.3.1.exe) · [Đối chiếu 15 bảng có chữ](DOI-CHIEU-PC.md)
+**[PC 1.3.4 cho Silver Palace Global 1.0.1.11](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/tag/v1.3.4)** · [Tải EXE chạy trực tiếp](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/download/v1.3.4/Yuu-Viet-Hoa-1.3.4.exe) · [Đối chiếu 15 bảng có chữ](DOI-CHIEU-PC.md)
 
 ## Android 8 trở lên · Silver Palace Global 1.0.1.5
 
@@ -19,7 +19,7 @@ Chọn **English** trong game, tải đủ tài nguyên rồi thoát hẳn. Vớ
 
 ### Đã có Yuu trên PC
 
-Mở đúng bản đang dùng, chọn **Cập nhật** hoặc **Có bản 1.3.1** ở thanh trên, bấm **Cập nhật lên 1.3.1** rồi xác nhận. Yuu sẽ mở lại trong thư mục cũ. Bạn không cần tải thêm tệp ở mục cài mới.
+Mở đúng bản đang dùng, chọn **Cập nhật** hoặc **Có bản 1.3.4** ở thanh trên, bấm **Cập nhật lên 1.3.4** rồi xác nhận. Yuu sẽ mở lại trong thư mục cũ. Bạn không cần tải thêm tệp ở mục cài mới.
 
 - Khi chuyển từ 1.2.4 đã cài bằng Setup, Yuu vẫn tải bộ cài chuyển tiếp một lần. Bộ cài tự chạy khi nhận diện đúng thư mục cập nhật và bản cài cũ. Lối tắt chuyển sang tên cố định **Yuu Việt Hoá**.
 - Kể từ 1.2.5, cả bản cài và bản chạy trực tiếp chỉ tải tệp ứng dụng. Yuu đối chiếu dung lượng và SHA-256, giữ bản dự phòng trong lúc mở lại và thử khôi phục nếu khởi động thất bại. Thư mục hiện tại cần có quyền ghi. Bản sao bạn từng tải vào thư mục khác vẫn được giữ nguyên.
@@ -27,22 +27,37 @@ Mở đúng bản đang dùng, chọn **Cập nhật** hoặc **Có bản 1.3.1*
 
 **Đã cập nhật ứng dụng nhưng game vẫn còn chữ cũ** — Đặt ngôn ngữ chữ thành **English**, tải đủ tài nguyên rồi đóng game. Bấm **Cập nhật gói** nếu Yuu báo đã có gói, hoặc **Cài Việt hoá** nếu đây là lần đầu. Sau đó chọn **Kiểm Tra → Chi tiết gói**.
 
+### Khi Yuu báo “Có gói Việt hoá khác”
+
+Chọn **Kiểm Tra**. Yuu 1.3.4 sẽ hiển thị tên tệp và vị trí tương đối trong thư mục game. Bước kiểm tra không thay đổi tệp.
+
+| Trạng thái hoặc nút | Thao tác |
+|---|---|
+| **Cần cập nhật** | Yuu đã nhận diện gói cũ. Đóng game rồi bấm **Cập nhật gói**. |
+| **Tạm tắt gói** | Nếu bạn nhận ra gói cũ, bấm nút và xác nhận. Yuu đổi đuôi tệp, giữ nguyên dữ liệu và đối chiếu SHA-256. Tiếp theo, chọn **Cài Việt hoá** hoặc **Cập nhật gói**. |
+| **Mở thư mục** | Xác định tệp được báo. Chỉ gỡ mod bạn nhận ra, tốt nhất bằng ứng dụng đã cài mod. Khi chưa rõ, giữ nguyên và chọn **In Log Lỗi**. |
+| **Khôi phục gói** | Muốn dùng lại một gói đã tạm tắt, hãy gỡ gói Yuu đang hoạt động rồi chọn **Khôi phục gói**. Chỉ khôi phục tệp đáng tin cậy và tương thích với game. |
+
+![Màn hình báo xung đột tệp trên thư mục mô phỏng](xung-dot.png)
+
+Yuu chỉ hỗ trợ tạm tắt hai tên tệp cố định trong `SilverPalace/Content/Paks`. Đó là `pakchunk9999-YuuVietHoa-WindowsClient_99_P.pak` và `pakchunk9999-ViMod-WindowsClient_99_P.pak`. Tệp được giữ tại chỗ với đuôi `.yuu-off-` kèm SHA-256. Nếu có nhiều tệp, mỗi lần xác nhận chỉ áp dụng cho một tệp. Không xoá cả thư mục Paks. Các bản tạm tắt có thể bị launcher dọn khi sửa game.
+
 ### Cài lần đầu trên PC
 
-**[Tải Yuu 1.3.1 chạy trực tiếp](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/download/v1.3.1/Yuu-Viet-Hoa-1.3.1.exe)** · [Tải bộ Setup có lối tắt](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/download/v1.3.1/Yuu-Viet-Hoa-Setup-1.3.1.exe) · [Bản phát hành](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/tag/v1.3.1)
+**[Tải Yuu 1.3.4 chạy trực tiếp](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/download/v1.3.4/Yuu-Viet-Hoa-1.3.4.exe)** · [Tải bộ Setup có lối tắt](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/download/v1.3.4/Yuu-Viet-Hoa-Setup-1.3.4.exe) · [Bản phát hành](https://github.com/xkihuh/Yuu-Viet-Hoa/releases/tag/v1.3.4)
 
-Chọn một trong hai tệp. **Người mới có thể cài thẳng 1.3.1.** Cả hai tệp đều có sẵn bộ dịch ngoại tuyến. Bộ Setup cài ứng dụng vào Windows. Để áp dụng tiếng Việt, hãy mở Yuu và thực hiện các bước sau.
+Chọn một trong hai tệp. **Người mới có thể cài thẳng 1.3.4.** Cả hai tệp đều có sẵn bộ dịch ngoại tuyến. Bộ Setup cài ứng dụng vào Windows. Để áp dụng tiếng Việt, hãy mở Yuu và thực hiện các bước sau.
 
 1. Mở game, chọn **English** cho ngôn ngữ chữ, tải đủ tài nguyên rồi thoát hẳn.
 2. Mở Yuu. Kiểm tra đường dẫn tự tìm được. Nếu cần, bấm **Chọn Thư Mục** hoặc kéo thư mục game vào cửa sổ.
 3. Bấm **Cài Việt hoá** khi cài mới. Nếu đã có gói Yuu, bấm **Cập nhật gói**.
 4. Bấm **Kiểm Tra** rồi mở game với ngôn ngữ **English**. Nếu gặp lỗi, thoát game, bấm **In Log Lỗi** ngay sau khi kiểm tra để lưu báo cáo JSON rồi chọn **Gỡ Việt hoá** để khôi phục chữ gốc. Không đăng công khai ảnh có thông tin tài khoản.
 
-![Kết quả kiểm tra trên thư mục game mô phỏng sau khi nâng cấp gói 1.2.10](kiem-tra-pc.png)
+![Kết quả kiểm tra trên thư mục game mô phỏng sau khi xử lý xung đột](kiem-tra-pc.png)
 
 ### Vì sao Yuu từng hiển thị 26.074 mục?
 
-Đó là số mục chứa chữ cái A–Z trong riêng 11 bảng chương. Bản PC 1.3.1 hiển thị cả gói và phân biệt tệp cài trên máy với dữ liệu đi kèm. 15 bảng có chữ của bản 1.0.1.11 gồm **64.884 mục**, trong đó **61.888 mục có nội dung** và 2.996 mục để trống hoặc ghi `None`. Có 60.056 mục khác nguyên bản. Các mục giữ nguyên gồm tên, ký hiệu, mã và có thể còn câu chưa dịch.
+Đó là số mục chứa chữ cái A–Z trong riêng 11 bảng chương. Bản PC 1.3.4 hiển thị cả gói và phân biệt tệp cài trên máy với dữ liệu đi kèm. 15 bảng có chữ của bản 1.0.1.11 gồm **64.884 mục**, trong đó **61.888 mục có nội dung** và 2.996 mục để trống hoặc ghi `None`. Có 60.070 mục khác nguyên bản. Các mục giữ nguyên gồm tên, ký hiệu, mã và có thể còn câu chưa dịch.
 
 [Đọc báo cáo từng bảng và cách đếm](DOI-CHIEU-PC.md) · [Xem ảnh Chi tiết gói](chi-tiet-goi.png)
 
@@ -52,13 +67,15 @@ Vào **Cập nhật** ở thanh trên và bật **Tự cập nhật ứng dụng
 
 Yuu so cả mã lẫn văn bản tiếng Anh, ưu tiên bản đã có và dùng bộ dịch ngoại tuyến cho câu mới đọc được. Tin nhắn, thư, kỹ năng, phụ đề và sự kiện được xử lý khi nằm trong bảng chữ hỗ trợ. Các tên riêng đã nhận diện được giữ nguyên. Dịch máy có thể sai ngữ cảnh. Những phần không xác minh được sẽ giữ nguyên tiếng Anh. Gói mã hoá mới, nội dung từ máy chủ, chữ trong ảnh hay phim có thể nằm ngoài phạm vi này.
 
-### Kết quả kiểm tra 1.3.1
+### Kết quả kiểm tra 1.3.4
 
-- [Kiểm tra trên Windows](https://github.com/xkihuh/Yuu-Viet-Hoa/actions/runs/49998736080) đã xác nhận cài mới, khởi chạy, gỡ ứng dụng và nâng cấp từ 1.2.4.
-- [Cập nhật tại chỗ từ 1.2.6](https://github.com/xkihuh/Yuu-Viet-Hoa/actions/runs/49999014045) giữ lại thư mục cài, trình gỡ và tuỳ chọn cập nhật.
-- Trên thư mục mô phỏng, Yuu đã thay gói 1.2.10, xác minh tệp và kiểm tra hai bản sao của mỗi bảng ở Client và Patch. Cả hai nằm trong cùng một PAK. Bản dịch có dùng máy và hiệu đính. Chưa kiểm tra hiển thị trực tiếp trong game.
+Bản dịch đã được hiệu đính thêm 115 mục, trong đó có lời thoại của Alf, manh mối về chiếc mũ, cuộc đua của các hiệp sĩ và cách xưng hô với ông chủ Williams. Những địa danh đã nhận diện như Morgue Street và Dayfair Way được giữ nguyên.
+
+- [Kiểm tra trên Windows](https://github.com/xkihuh/Yuu-Viet-Hoa/actions/runs/50077814407) đã xác nhận cài mới, khởi chạy, gỡ ứng dụng và nâng cấp từ 1.2.4.
+- [Cập nhật tại chỗ từ 1.3.1](https://github.com/xkihuh/Yuu-Viet-Hoa/actions/runs/50078056623) giữ lại thư mục cài, trình gỡ và tuỳ chọn cập nhật.
+- Trên thư mục mô phỏng, Yuu đã nâng cấp các gói 1.2.10, 1.3.1 và 1.3.3, xác minh tệp và kiểm tra hai bản sao của mỗi bảng ở Client và Patch. Cả hai nằm trong cùng một PAK. Bản dịch có dùng máy và hiệu đính. Chưa kiểm tra hiển thị trực tiếp trong game.
 - **Còn thiếu** nghĩa là một số bảng chưa được xác minh. Khi giao diện chính chưa khớp trên 1.0.1.11, Yuu chỉ cài các chương khớp cùng bảng khởi động, nhiệm vụ và cốt truyện chung nếu có ít nhất một chương khớp. Bảng giao diện chính vẫn dùng tiếng Anh. Nếu không đủ dữ liệu, Yuu dừng trước khi ghi.
-- Nếu vẫn gặp lỗi, bấm **In Log Lỗi** sau khi cài hoặc kiểm tra. Mục `LanguageFiles` ghi tên PAK tiếng Anh, số byte, SHA-256, phiên bản tài nguyên nếu có và kết quả đối chiếu. Không cần đăng công khai dữ liệu tài khoản hoặc tệp game.
+- Nếu vẫn gặp lỗi, bấm **In Log Lỗi** sau khi cài hoặc kiểm tra. Hai mục `Conflicts` và `Backups` ghi tệp xung đột và gói tạm tắt. Xem lại tên tệp trước khi chia sẻ. Mục `LanguageFiles` ghi tên PAK tiếng Anh, số byte, SHA-256, phiên bản tài nguyên nếu có và kết quả đối chiếu. Không cần đăng công khai dữ liệu tài khoản hoặc tệp game.
 - **Ẩn mẫu UID** chỉnh sáu trường chữ khi dùng đủ bảng. Chữ UID và số ở góc màn hình vẫn có thể hiện. Kiểm tra kỹ trước khi chia sẻ ảnh. Đây là bản mod không chính thức và có rủi ro với tài khoản. Các tệp EXE chưa ký số.
 
-[Mã SHA-256](downloads/SHA256SUMS-1.3.1.txt) · [Hướng dẫn đầy đủ](Yuu-Huong-Dan.txt) · [Nguồn và giấy phép](Yuu-Giay-Phep.txt)
+[Mã SHA-256](downloads/SHA256SUMS-1.3.4.txt) · [Hướng dẫn đầy đủ](Yuu-Huong-Dan.txt) · [Nguồn và giấy phép](Yuu-Giay-Phep.txt)
