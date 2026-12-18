@@ -1,26 +1,26 @@
-﻿YUU VIỆT HOÁ 1.3.7  •  SILVER PALACE GLOBAL  •  WINDOWS 64-BIT
+﻿YUU VIỆT HOÁ 1.3.8  •  SILVER PALACE GLOBAL  •  WINDOWS X64
 
-Yuu chuẩn bị bản dịch và mở cửa sổ SilverPalaceTools 0.2.14 gốc để bạn xác nhận cài, cập nhật, gỡ hoặc che UID. Trên máy cần có công cụ 0.2.14 khớp bộ cài đã đối chiếu. Bản EXE và Setup của Yuu đều có sẵn bảng hiệu đính, không kèm ứng dụng của bên thứ ba. Chỉ cần một trong hai bản Yuu. Không phải cài lại các bản Yuu trước.
+Cài lần đầu
+1. Mở Silver Palace, chọn English cho ngôn ngữ chữ, tải đủ tài nguyên rồi thoát game và launcher.
+2. Mở Yuu. Nếu đường dẫn sai, chọn Chọn Thư Mục và trỏ tới thư mục Silver Palace đang chơi. Ví dụ C:\Program Files\SilverPalaceLauncherGlobal\Silver Palace
+3. Bấm Kiểm Tra để xem số gói khớp. Bước này không sửa game. Bấm Chi tiết gói để xem số mục trong các bảng tương ứng.
+4. Bấm Cài Việt hoá. Yuu sao lưu và kiểm tra SHA-256 trước khi hỏi có thay các gói chữ hay không. Chọn Không để huỷ. Chọn Có nếu đồng ý với phạm vi và rủi ro hiển thị. Nếu Windows yêu cầu quyền ghi, chỉ xác nhận cho đúng bản Yuu bạn vừa mở.
+5. Mở lại game với English. Kiểm tra phần Cài đặt và một đoạn hội thoại. Sau đó bấm Kiểm Tra để đối chiếu lại.
 
-CÀI ĐẶT
-1. Đặt ngôn ngữ chữ trong game là English rồi thoát game, launcher và SilverPalaceTools. Mở Yuu bình thường. Yuu không mở ứng dụng khác với quyền quản trị viên.
-2. Bấm Kiểm Tra và xem thư mục game. Nếu nhận diện sai, dùng Chọn Thư Mục. Gỡ gói Yuu cũ bằng Gỡ Việt hoá trước khi đổi cách cài. Nếu máy đã có gói ViMod, dùng Cập nhật gói.
-3. Chọn Cài Việt hoá. Nếu Yuu chưa tìm ra ứng dụng gốc, chọn thư mục chứa silverpalace-vi-tools.exe. Yuu kiểm tra SHA-256 của ứng dụng. File SilverPalaceTools-VietHoa-Setup-0.2.14.exe là bộ cài, còn tệp được mở là ứng dụng đã cài đặt.
-4. Chọn Có để Yuu sao lưu và hiệu đính bảng nguồn rồi mở ứng dụng gốc. Chọn Không để mở ứng dụng gốc với bảng hiện có. Huỷ để dừng. Kiểm tra đúng đường dẫn và chọn bản mod tiếng Việt trong cửa sổ gốc. Đọc cảnh báo rồi tự xác nhận nếu chấp nhận rủi ro. Không dùng phụ đề nổi.
-5. Khi xong, đóng công cụ gốc và bấm Kiểm Tra. “Có tệp ViMod” chỉ xác nhận tệp trên đĩa. Mở game kiểm tra cả Cài đặt, nhiệm vụ và phụ đề. Yuu không xác nhận kết quả chỉ vì mở được công cụ hoặc tìm thấy tệp.
+Cơ chế
+Yuu tự tạo các gói chữ bằng dữ liệu đi kèm. Ứng dụng thay trực tiếp các gói English có tên, vị trí và nội dung gốc đã nhận diện. Không cần bản Yuu cũ, bộ cài khác hay DLL bổ sung. Không đặt gói rời vào Content/Paks hoặc Saved/Paks. Yuu không thay tệp chạy của game.
 
-PHIÊN BẢN GAME
-Yuu không yêu cầu trùng số phiên bản game khi mở công cụ gốc. Với game 1.0.1.13 và các bản mới, SilverPalaceTools vẫn tự quyết định khả năng tương thích, có thể từ chối cài hoặc tải lại dữ liệu của nó. Yuu không sửa thông tin phiên bản, không ghi đè gói English và không tự chuyển sang gói rời. Bảng nguồn đã đối chiếu là 1.0.1.11-vi.5. Chưa kiểm chứng game thật 1.0.1.13 nạp bản dịch hiệu đính.
-Khi hai bảng JSON thay đổi, Yuu ghép theo mã và câu tiếng Anh. Nếu mã cũ có câu mới, Yuu giữ bản dịch mới sẵn có. Với câu chưa dịch, Yuu thử dùng lại câu đã duyệt và từ điển, sau đó có thể dịch ngoại tuyến với giới hạn 512 lần thử mỗi lượt. Nếu quá ít câu nguồn khớp, Yuu không ghi. Có thể chọn Không để mở công cụ gốc mà không sửa dữ liệu. Dịch tự động có thể sai ngữ cảnh hoặc bỏ sót tên mới.
+Bản dịch tham chiếu dựa trên dữ liệu Global 1.0.1.11 đã hiệu đính. Tối đa 12 gói gồm 1 gói chung với 4 bảng và 11 gói chương. Yuu kiểm tra theo từng tệp, kể cả trên 1.0.1.13 và phiên bản mới. Nếu bảng chính không khớp, giao diện vẫn dùng bản gốc. Câu mới, tài nguyên không khớp, thiếu hoặc trùng có thể vẫn là tiếng Anh. Số mục khác bản gốc không phải là tỷ lệ dịch chính xác. Giữ tên nhân vật, địa danh và cách gọi riêng là chủ đích.
 
-GỠ VÀ KHÔI PHỤC
-• Gỡ Việt hoá mở trình gỡ của công cụ gốc khi có ViMod. Hãy xác nhận ở đó. Nếu từng cài gói cũ của Yuu, Yuu chỉ gỡ tệp cũ đã xác minh.
-• Để khôi phục bảng chữ, đóng SilverPalaceTools rồi dùng Chọn Thư Mục và chọn thư mục data của công cụ. Bản sao gốc có tên textmap_vi_full.json.yuu-0214-original hoặc đuôi .bak có mã SHA-256 với bảng mới. Yuu từ chối khôi phục nếu bảng đã bị thay ngoài ứng dụng. Khôi phục JSON không tự gỡ bản dịch trong game.
-• Ẩn mẫu UID mở công cụ gốc để bạn chọn chế độ che UID. Công tắc ở Yuu không xác nhận UID đã ẩn. Hãy xem cả góc màn hình và hồ sơ trước khi chia sẻ ảnh.
-• Mod có rủi ro khoá tài khoản. Chỉ dùng khi được phép. Tính năng che UID không ngăn xử lý tài khoản. EXE chưa ký số.
+Nếu game vẫn là tiếng Anh
+Thông báo đã xác minh chỉ xác nhận tệp trên ổ đĩa. Game hoặc launcher có thể từ chối, bỏ qua hoặc tải lại tệp. Chưa xác thực hiển thị trên máy chủ thật của 1.0.1.13. Nếu tệp bị trả về English hoặc game báo lỗi, hãy thoát game, chọn Gỡ Việt hoá, sau đó dùng chức năng kiểm tra hoặc sửa tệp của launcher nếu cần. Không chép đè tệp lạ. Chỉ nút In Log Lỗi mới xuất báo cáo ra ngoài.
 
-KIỂM TRA BẢN DỊCH
-• Mở Chi tiết gói để xem số liệu của 15 bảng tham chiếu. 64.884 mục gồm 61.888 mục có nội dung, 2.996 ô trống hoặc giá trị giữ chỗ. Có 60.071 mục khác nguyên văn tiếng Anh. Trong 11 bảng chương, 26.074 mục có chữ Latin, 25.990 mục khác nguyên văn.
-• 869 mục thay đổi so với Yuu 1.3.6. Trong 10.233 mục nội dung khác bộ tham chiếu 0.2.14 có 149 mục trước kia còn nguyên tiếng Anh. Bốn bảng chương khác có 6.954 ô JSON nguồn None từng bị điền cùng một lời thoại. Bảng hiệu đính trả chúng về None. Chưa có căn cứ để dịch các ô thiếu câu gốc.
-• Kiểm Tra hiển thị trong Yuu. Chỉ In Log Lỗi mới ghi báo cáo của Yuu ra ngoài. Nút Cập nhật dành cho ứng dụng Yuu, không thay trình cài gốc hoặc tự cài mod khi mở.
-• Nguồn và giấy phép trong Yuu-Giay-Phep.txt. Dự án https://github.com/xkihuh/Yuu-Viet-Hoa
+Khôi phục
+Trước khi cập nhật game, đổi bản Yuu hoặc gỡ ứng dụng, hãy đóng game và launcher rồi bấm Gỡ Việt hoá. Yuu chỉ khôi phục tệp đã nhận diện, kiểm tra lại và giữ bản sao. Nếu quá trình bị gián đoạn, mở lại đúng phiên bản Yuu bằng cùng tài khoản Windows và chọn Gỡ Việt hoá khi có thể. Không xoá hay di chuyển thư mục %LOCALAPPDATA%\YuuVietHoa\install-…sha256.english. Nếu có tệp lạ hoặc mất bản sao, hãy sửa tệp bằng launcher.
+
+Ẩn mẫu UID chỉ thay sáu mẫu chữ trong gói chính nếu gói này khớp. UID do game tự vẽ có thể vẫn hiển thị. Hãy kiểm tra ảnh trước khi chia sẻ. Tính năng này không bảo vệ tài khoản khỏi xử lý vi phạm.
+
+Cập nhật
+Nút Cập nhật dùng để kiểm tra và thay ứng dụng tại chỗ. Tính năng tự cập nhật có thể bật trong cửa sổ này. Hãy khôi phục English trước khi đổi bản Yuu. Ứng dụng không tự ý thay các gói game khi khởi động.
+
+Đây là công cụ cộng đồng. Sửa dữ liệu game có thể vi phạm điều khoản sử dụng, làm game không khởi động hoặc khiến tài khoản bị khoá. Chỉ tiếp tục nếu bạn chấp nhận rủi ro.
