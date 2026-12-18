@@ -1,12 +1,10 @@
-# Đối chiếu Yuu Việt Hoá PC 1.3.7
-
-**Phạm vi** gồm 19 bảng stock trong bộ cài 0.2.14, hai bảng JSON của bản dịch 1.0.1.11-vi.5 và cấu trúc ngoài của PAK mẫu. Không có bảng nguồn xác minh riêng cho 1.0.1.13. Các số liệu bên dưới không phải số câu đã hiển thị trong game.
+# Đối chiếu Yuu Việt Hoá PC 1.3.8
 
 ### Cách cài
 
-Ảnh hướng dẫn của nhà phát hành cho biết bộ 0.2.14 thêm một PAK và một tệp nạp. Tệp PAK đã kiểm tra có 13.980.799 byte, phiên bản Unreal PAK 11. Chỉ mục và 42 khối đều được mã hoá. Kiểm tra độ dài, cờ mã hoá và mã kiểm tra của từng khối cho thấy có 19 cặp khối trùng nhau. Chưa xác định nội dung bên trong từ chính PAK.
+Các bảng chữ từ bộ tham chiếu 1.0.1.11 và dữ liệu 0.2.14 đã được hiệu đính trong 1.3.7. Bản 1.3.8 giữ các chỉnh sửa đó và tự chia bảng thành các gói theo tên gốc. Không mở ứng dụng khác và không phân phối DLL nạp gói rời.
 
-Yuu chuyển sang cửa sổ thật của SilverPalaceTools sau khi người dùng chọn và ứng dụng khớp SHA-256. Yuu chỉ xử lý bảng dịch JSON trước bước đó. Người dùng kiểm tra lại đúng game và xác nhận thao tác trong công cụ gốc. Yuu không cài tệp nạp, không thay các gói English và không gọi cài tự động theo phiên bản.
+Mỗi gói cần có một đường dẫn phù hợp và đúng mã SHA-256 đã xác minh. Sau khi kiểm tra bản sao, ứng dụng hỏi trước khi thay tệp. Nếu phiên bản thay đổi ngay trong khi cài, Yuu dừng thao tác. Không suy diễn khả năng tương thích từ riêng số phiên bản.
 
 ### Đối chiếu nội dung
 
@@ -47,10 +45,10 @@ Yuu chuyển sang cửa sổ thật của SilverPalaceTools sau khi người dù
 
 ### Kiểm tra ứng dụng
 
-- Yuu nhận diện đúng SHA-256 của trình cài, ứng dụng gốc, bảng dịch và PAK đã cung cấp. Trong Wine, ứng dụng nhận diện gói mẫu trên thư mục mô phỏng báo 1.0.1.13. Các tệp game mẫu không đổi sau khi kiểm tra.
-- Đã thử logic điều hướng với các phiên bản mô phỏng 1.0.1.11, 1.0.1.13, 1.0.1.14, 1.1.2.94 và 2.0.0.1. Dùng hàm mô phỏng ở bước mở công cụ bên ngoài. Không chạy game, không xác minh được hành vi cài đặt của bên thứ ba.
-- Đã kiểm tra sao lưu, khôi phục, lỗi mở ứng dụng, từ chối tệp thực thi khác SHA-256, giữ nguyên văn bản mới khi trùng mã nhưng khác nội dung và nhận diện bản sao bị thay đổi.
-- Chưa xác nhận ẩn UID thật, khả năng nhận JSON mới của 0.2.14 hay độ phủ nội dung 1.0.1.13. Không tự động phát hành qua kênh ổn định.
+- 68 nhóm kiểm thử Go đạt. Có kiểm tra máy mới, thay đổi số phiên bản, bỏ qua gói khác nội dung, huỷ sau khi sao lưu, thay đổi dữ liệu sau xác nhận, cài dở và khôi phục.
+- Trong Wine trên thư mục mô phỏng với số phiên bản 1.0.1.13, ứng dụng tạo 12 bản sao trước hộp xác nhận. Khi huỷ, mã SHA-256 của các tệp game giữ nguyên. Khi cài, giải nén độc lập 12 gói cho đúng 15 bảng Yuu. Bật Ẩn mẫu UID chỉ đổi gói chính. Sau khi gỡ, 26 tệp đối chiếu đều khớp SHA-256 ban đầu.
+- GitHub Actions kiểm tra cài mới, mở, gỡ ứng dụng và nâng cấp từ bộ cài 1.2.4 trên Windows.
+- Chưa có kết quả chạy game thật 1.0.1.13. Các kiểm tra này không xác nhận game chấp nhận gói, UID đã biến mất hoặc toàn bộ nội dung mới đã dịch.
 
 ### SHA-256 đối chiếu
 
